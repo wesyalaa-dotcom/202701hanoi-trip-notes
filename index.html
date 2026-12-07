@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>河內 KTV 全站中越對照指南｜2025新行政區劃、9play 商K價目、防雷規矩與 TikTok 總覽</title>
+  <title>河內小旅行</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -75,19 +75,23 @@
           <i data-lucide="mic-2" class="w-5 h-5"></i>
         </div>
         <div class="min-w-0">
-          <h1 class="text-base sm:text-lg font-bold text-slate-900 truncate">河內 KTV 全站中越對照指南</h1>
-          <p class="text-xs text-slate-500 truncate">整合 karaokektvhanoi.vn＋9play.com.tw＋2025 新坊/社＋TikTok 實測帳號</p>
+          <h1 class="text-base sm:text-lg font-bold text-slate-900 truncate">河內小旅行</h1>
         </div>
       </div>
-      <nav class="hidden md:flex items-center gap-1 text-sm font-medium">
-        <a href="#rules-section" class="px-3 py-1.5 rounded-lg text-amber-700 hover:bg-amber-50 transition">防雷規矩</a>
-        <a href="#pricing-guide" class="px-3 py-1.5 rounded-lg text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 transition">消費與大致價格</a>
-        <a href="#map-section" class="px-3 py-1.5 rounded-lg text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 transition">地圖示意圖</a>
-        <a href="#directory-section" class="px-3 py-1.5 rounded-lg text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 transition">場館與 TikTok</a>
+      <div class="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl shrink-0">
+        <button type="button" id="tab-ktv-btn" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-sm transition">Hanoi KTV</button>
+        <button type="button" id="tab-mipan-btn" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition">Mipan trip plan</button>
+      </div>
+      <nav id="ktv-subnav" class="hidden lg:flex items-center gap-1 text-sm font-medium">
+        <a href="#rules-section" class="px-2.5 py-1.5 rounded-lg text-amber-700 hover:bg-amber-50 transition">防雷規矩</a>
+        <a href="#pricing-guide" class="px-2.5 py-1.5 rounded-lg text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 transition">消費與價格</a>
+        <a href="#map-section" class="px-2.5 py-1.5 rounded-lg text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 transition">地圖</a>
+        <a href="#directory-section" class="px-2.5 py-1.5 rounded-lg text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 transition">場館清單</a>
       </nav>
     </div>
   </header>
 
+  <div id="page-ktv">
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
 
     <!-- Overview & Booking Banner -->
@@ -382,7 +386,94 @@
     </section>
 
   </main>
+  </div>
 
+  <!-- Page 2: Mipan trip plan -->
+  <div id="page-mipan" class="hidden">
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-6 space-y-6">
+
+      <!-- Hero Summary -->
+      <section class="bg-gradient-to-br from-slate-900 via-rose-950 to-slate-900 text-white rounded-2xl p-5 sm:p-7 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-rose-200 text-xs font-semibold">
+            <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+            <span>2027/01/07 (四) – 01/14 (四)｜8 天 7 夜</span>
+          </span>
+          <span class="text-xs font-mono text-amber-300">匯率基準：1 TWD ≈ 820 VND（100萬 ≈ NT$1,220–1,300）</span>
+        </div>
+        <div>
+          <h2 class="text-xl sm:text-2xl font-bold leading-snug">河內四人 8 天極致暗黑全攻略（合併最終版）</h2>
+          <p class="text-xs sm:text-sm text-slate-300 mt-1.5 leading-relaxed">
+            頂級 NURU・VAGAA 劇本殺・薄紗裸 K 群舞・帝王洗浴・性感女舞秀・精華美食
+          </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2 text-xs">
+          <div class="bg-white/10 border border-white/10 rounded-xl p-3 space-y-1">
+            <div class="text-rose-200 font-semibold">去回航班</div>
+            <div class="text-slate-100 leading-relaxed">去：1/7 KHH 16:15 → HAN 18:05<br/>回：1/14 HAN 11:45 → KHH 15:15</div>
+          </div>
+          <div class="bg-white/10 border border-white/10 rounded-xl p-3 space-y-1">
+            <div class="text-rose-200 font-semibold">下榻五星大本營</div>
+            <div class="text-slate-100 leading-relaxed">Hanoi Le Chateau Hotel &amp; Spa<br/>23-25 Hàng Thiếc（早餐 06:30–10:00）</div>
+          </div>
+          <div class="bg-white/10 border border-white/10 rounded-xl p-3 space-y-1">
+            <div class="text-rose-200 font-semibold">人員與作息定位</div>
+            <div class="text-slate-100 leading-relaxed">四兄弟滿編團（全員不喝酒）<br/>暗黑優先・每天 10:15 後出門</div>
+          </div>
+          <div class="bg-white/10 border border-white/10 rounded-xl p-3 space-y-1">
+            <div class="text-rose-200 font-semibold">核心戰略</div>
+            <div class="text-slate-100 leading-relaxed">連 7 晚共 8 場暗黑戰役<br/>不租外宿不帶過夜，預算全砸群舞與雙飛</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mipan Interactive Map -->
+      <section id="mipan-map-section" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm space-y-3.5">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2">
+              <i data-lucide="map" class="w-5 h-5 text-rose-600"></i>
+              <span>Mipan 行程專屬互動地圖（全 35 個標記點）</span>
+            </h3>
+            <p class="text-xs text-slate-500 mt-0.5">點擊地標可查看安排天數、價位與聯絡方式，並一鍵複製越文地址給 Grab。</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs font-semibold">
+            <button type="button" data-mzoom="all" class="mzoom-btn px-2.5 py-1.5 rounded-lg bg-rose-600 text-white transition">河內全圖</button>
+            <button type="button" data-mzoom="oldquarter" class="mzoom-btn px-2.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">老城區核心</button>
+            <button type="button" data-mzoom="caugiay" class="mzoom-btn px-2.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">紙橋/美亭戰區</button>
+            <button type="button" data-mzoom="badinh" class="mzoom-btn px-2.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">巴亭/棟多</button>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-1.5 text-xs font-semibold" id="mipan-map-cat-filters">
+          <button type="button" data-mcat="all" class="mcat-btn px-2.5 py-1 rounded-full bg-slate-900 text-white transition">全部 (35)</button>
+          <button type="button" data-mcat="hotel" class="mcat-btn px-2.5 py-1 rounded-full bg-amber-100 text-amber-900 hover:bg-amber-200 transition">🏨 飯店與景點</button>
+          <button type="button" data-mcat="dark" class="mcat-btn px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 hover:bg-rose-200 transition">🔥 暗黑與洗頭養生</button>
+          <button type="button" data-mcat="club" class="mcat-btn px-2.5 py-1 rounded-full bg-purple-100 text-purple-800 hover:bg-purple-200 transition">💃 歌舞秀與夜店</button>
+          <button type="button" data-mcat="food" class="mcat-btn px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 hover:bg-emerald-200 transition">🍜 精選美食</button>
+          <button type="button" data-mcat="shop" class="mcat-btn px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 hover:bg-sky-200 transition">🛍️ 換匯與伴手禮</button>
+        </div>
+
+        <div id="mipan-map" class="w-full h-[400px] sm:h-[460px] rounded-xl border border-slate-200 z-10"></div>
+      </section>
+
+      <!-- Section Switcher (Sticky mobile-friendly pills) -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-2.5 shadow-sm">
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-1.5 text-xs font-bold" id="mipan-section-tabs">
+          <button type="button" data-mipan-tab="overview" class="mipan-tab-btn px-3 py-2.5 rounded-xl bg-rose-600 text-white transition text-center">總覽＆必看</button>
+          <button type="button" data-mipan-tab="schedule" class="mipan-tab-btn px-3 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 transition text-center">Day 1–8 時刻表</button>
+          <button type="button" data-mipan-tab="venues" class="mipan-tab-btn px-3 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 transition text-center">暗黑名店總覽</button>
+          <button type="button" data-mipan-tab="games" class="mipan-tab-btn px-3 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 transition text-center">破冰遊戲＆鐵律</button>
+          <button type="button" data-mipan-tab="food" class="mipan-tab-btn px-3 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 transition text-center">秀場美食伴手禮</button>
+          <button type="button" data-mipan-tab="budget" class="mipan-tab-btn px-3 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 transition text-center">預算越語＆清單</button>
+        </div>
+      </div>
+
+      <!-- Dynamic Content Root -->
+      <div id="mipan-dynamic-root" class="space-y-5"></div>
+
+    </main>
+  </div>
   </div>
 
   <!-- Toast Notification -->
@@ -1072,6 +1163,444 @@
     ];
 
     let currentView = 'cards';
+
+    const mipanData = {"places": [{"id": "M1", "cat": "hotel", "name": "Hanoi Le Chateau Hotel & Spa（五星大本營）", "day": "Day 1–8", "address": "23-25 P. Hàng Thiếc, Hoàn Kiếm, Hà Nội", "info": "早餐 06:30–10:00｜不在週末禁車區內，汽車可直達門口｜+84 24 3935 2333", "lat": 21.0332, "lng": 105.8473}, {"id": "M2", "cat": "hotel", "name": "河內大教堂（Nhà thờ Lớn Hà Nội）", "day": "Day 2 10:30", "address": "40 Nhà Chung, Hoàn Kiếm, Hà Nội", "info": "免費參觀 08:00–11:00｜過年前常有女生穿奧黛拍照", "lat": 21.0288, "lng": 105.8489}, {"id": "M3", "cat": "hotel", "name": "還劍湖（Hồ Hoàn Kiếm 湖北端）", "day": "Day 4 10:15", "address": "Hồ Hoàn Kiếm, Hoàn Kiếm, Hà Nội", "info": "週日上午奧黛正妹潮｜遠遠欣賞勿近拍（保障肖像權）", "lat": 21.0315, "lng": 105.852}, {"id": "M4", "cat": "hotel", "name": "昇龍水上木偶 / Lune 竹馬戲（雨備）", "day": "雨天備案", "address": "57B Đinh Tiên Hoàng / 42 Tràng Tiền, Hoàn Kiếm", "info": "木偶 10–20萬 / 竹馬戲 80–175萬 VND", "lat": 21.0317, "lng": 105.8532}, {"id": "M5", "cat": "dark", "name": "【暗黑①】Mr. Spa 老城 VIP 洗塵會所", "day": "Day 1 21:45", "address": "64 Bạch Đằng 3 樓, Hoàn Kiếm, Hà Nội", "info": "09:00–04:00｜60–75分約 180–260萬｜+84 92 121 6464 / 0979 126 464", "lat": 21.03, "lng": 105.8595}, {"id": "M6", "cat": "dark", "name": "【暗黑②】VAGAA Massage 河內劇本殺", "day": "Day 2 14:00 / Day 6–7 二刷候選", "address": "8 Ngõ 15 Trung Kính, Yên Hoà, Cầu Giấy, Hà Nội", "info": "14:00–00:00｜預估 300–450萬/人｜情境主題房＋制服角色扮演", "lat": 21.0155, "lng": 105.7968}, {"id": "M7", "cat": "dark", "name": "【暗黑③】J Spa（頂級日式 Nuru）", "day": "Day 3 14:45 / Day 7 畢業候選", "address": "168 P. Ngọc Khánh, Ba Đình, Hà Nội", "info": "10:00–22:00｜75分 170萬起 / 90分 250–270萬 / 雙飛 350–450萬｜WhatsApp +84 972 267 979", "lat": 21.028, "lng": 105.8185}, {"id": "M8", "cat": "dark", "name": "【暗黑④】紙橋郡 薄紗／裸 K 戰區", "day": "Day 3 19:00", "address": "Cầu Giấy 紙橋郡娛樂區（如 97 Cầu Giấy / 31 Nguyễn Khang）", "info": "19:00 準時搶第一輪｜公費每人約 100–130萬＋坐台 200萬＋打賞鈔 50–100萬（短鐘 S 另計 250–300萬）", "lat": 21.0312, "lng": 105.7965}, {"id": "M9", "cat": "dark", "name": "【暗黑⑤A】Titan VIP 大按摩浴缸泡泡浴", "day": "Day 4 17:40（與龍宮二選一）", "address": "175 Quan Hoa, Cầu Giấy, Hà Nội", "info": "11:00–02:00｜75–90分約 150–220萬｜超大雙人 Jacuzzi 玫瑰花瓣浴＋熱油 Nuru", "lat": 21.0338, "lng": 105.7992}, {"id": "M10", "cat": "dark", "name": "【暗黑⑤B】龍宮 VIP 四兄弟大泳池房", "day": "Day 4 17:40（與 Titan 二選一）", "address": "紙橋郡（Cầu Giấy）大型龍宮會所", "info": "14:00–01:00｜泳池派對＋全套小費每人約 380–450萬｜必帶防水 10 萬鈔", "lat": 21.0265, "lng": 105.792}, {"id": "M11", "cat": "dark", "name": "【暗黑⑥】Neko 拉城店（專門 Nuru 氣墊床旗艦）", "day": "Day 5 18:30 / Day 7 畢業候選", "address": "29 Đ. La Thành, Ô Chợ Dừa, Đống Đa, Hà Nội", "info": "10:00–02:00｜75–90分約 160–250萬｜+84 96 808 4689｜※勿跑錯紙橋分店", "lat": 21.0215, "lng": 105.826}, {"id": "M12", "cat": "dark", "name": "【暗黑⑦】Tokyo Massage VIP（日式海藻滑床）", "day": "Day 6 14:30（或 VAGAA 二刷）", "address": "243 Quan Hoa, Cầu Giấy, Hà Nội", "info": "10:00–02:00｜75–90分約 180–280萬｜純日式海藻滑床＋檜木桶共浴", "lat": 21.0365, "lng": 105.798}, {"id": "M13", "cat": "dark", "name": "ILY Head Spa（越式洗頭＋臉部保養 100分）", "day": "Day 3 10:30", "address": "23 Hàng Mắm, Hoàn Kiếm, Hà Nội", "info": "09:00–22:00｜約 40–55萬含小費｜WhatsApp +84 85 507 1984", "lat": 21.034, "lng": 105.8548}, {"id": "M14", "cat": "dark", "name": "Sen Tài Thu（帝王岩鹽三溫暖補血）", "day": "Day 5 13:30", "address": "95 phố Hàng Lọng (Trần Quốc Toản), Hoàn Kiếm", "info": "09:00–22:00｜私人包廂 52–75萬（未含VAT）｜電話 0325 152 966", "lat": 21.0218, "lng": 105.8422}, {"id": "M15", "cat": "dark", "name": "Midori Spa（盲人深層推拿備案）", "day": "Day 4 午後備案", "address": "60 Ngõ Huyện, Hoàn Kiếm, Hà Nội", "info": "最後預約 22:00｜60分 32萬不收小費｜WhatsApp +84 981 818 945", "lat": 21.0285, "lng": 105.8468}, {"id": "M16", "cat": "club", "name": "Sparta Beer Club（週五最大場 Angel Dancers）", "day": "Day 2 19:10", "address": "Tầng M, Sông Hồng Land, 165 Thái Hà, Đống Đa", "info": "秀約 20:00 開演｜4人合菜＋無酒精飲品約 260–380萬｜預約 0911 165 165（指定 bàn tầng 1 sát sân khấu）", "lat": 21.0128, "lng": 105.8205}, {"id": "M17", "cat": "club", "name": "1900 Le Théâtre（全球百大夜店・Coyote 鋼管）", "day": "Day 2 22:00", "address": "8B Tạ Hiện, Hoàn Kiếm, Hà Nội", "info": "週五六 21:00–02:00｜活動夜約 30萬（含1飲）｜週末禁車需步行 3 分鐘", "lat": 21.0345, "lng": 105.852}, {"id": "M18", "cat": "club", "name": "Hero Club（鋼管辣妹＋美女 DJ）", "day": "Day 4 21:20", "address": "42M Yên Phụ, Ba Đình, Hà Nội", "info": "21:00–03:00｜每人約 20–35萬｜+84 98 926 42 42｜不受湖邊禁車影響", "lat": 21.0445, "lng": 105.8475}, {"id": "M19", "cat": "club", "name": "Kim Mã / Linh Lang 日本街 Girl Bar", "day": "Day 5 20:50", "address": "Linh Lang / Kim Mã, Ba Đình, Hà Nội", "info": "19:30–01:00｜推薦 Bar Bunny / Bar Karen｜軟飲低消＋坐檯約 60–100萬", "lat": 21.033, "lng": 105.8115}, {"id": "M20", "cat": "club", "name": "Lasvegas Beer Club（1–2m 超近距女舞秀）", "day": "Day 6 19:45", "address": "59 Nguyễn Hoàng, Mỹ Đình, Nam Từ Liêm", "info": "週一至六 20:00 開演｜每人約 25–40萬｜PasGo 1900 6005 預約（bàn gần sân khấu）", "lat": 21.0326, "lng": 105.776}, {"id": "M21", "cat": "food", "name": "Mì Gà Tần 24 Hàng Bồ（藥膳燉雞麵）", "day": "Day 1 21:10 宵夜", "address": "24 P. Hàng Bồ, Hoàn Kiếm, Hà Nội", "info": "17:30–23:30｜4–8萬 VND（只收現金）｜距飯店步行 4–5 分鐘", "lat": 21.0338, "lng": 105.8485}, {"id": "M22", "cat": "food", "name": "Bún Chả Đắc Kim（得金烤肉米線・米其林）", "day": "Day 2 11:50 午餐", "address": "1 P. Hàng Mành, Hoàn Kiếm, Hà Nội", "info": "09:00–21:00｜6–9萬 VND（只收現金）｜1966年老店", "lat": 21.0325, "lng": 105.8475}, {"id": "M23", "cat": "food", "name": "1946 Cửa Bắc（蟹粥火鍋・米其林必比登）", "day": "Day 3 12:30 午餐", "address": "Ngõ 3 Yên Thành, 61 P. Cửa Bắc, Ba Đình", "info": "10:30–22:30｜人均約 25萬（可刷卡）｜+84 24 6296 1946（必訂 4 位）", "lat": 21.0422, "lng": 105.8425}, {"id": "M24", "cat": "food", "name": "Phở Gia Truyền Bát Đàn（祖傳牛肉河粉）", "day": "Day 3 17:45 晚餐", "address": "49 P. Bát Đàn, Hoàn Kiếm, Hà Nội", "info": "06:00–10:00, 18:00–20:30｜5–6萬 VND｜清湯好消化墊胃", "lat": 21.0335, "lng": 105.8462}, {"id": "M25", "cat": "food", "name": "Café Đinh（丁咖啡陽台・熱蛋咖啡）", "day": "Day 4 11:15", "address": "2F, 13 Đinh Tiên Hoàng, Hoàn Kiếm, Hà Nội", "info": "07:00–22:00｜2.5萬起｜二樓陽台俯瞰還劍湖", "lat": 21.0318, "lng": 105.8528}, {"id": "M26", "cat": "food", "name": "Bánh Cuốn Thanh Vân（清雲粉捲・米其林）", "day": "Day 4 12:00 午餐", "address": "14 P. Hàng Gà, Hoàn Kiếm, Hà Nội", "info": "07:00–13:30｜3–3.5萬 VND（只收現金）", "lat": 21.0355, "lng": 105.847}, {"id": "M27", "cat": "food", "name": "Miến Lươn Đông Thịnh（東盛鱔魚冬粉）", "day": "Day 4 17:00 墊胃", "address": "87 P. Hàng Điếu, Hoàn Kiếm, Hà Nội", "info": "06:30–22:00｜5–6萬 VND｜距飯店步行 5 分鐘", "lat": 21.0342, "lng": 105.8458}, {"id": "M28", "cat": "food", "name": "Bún Chả Hương Liên（歐巴馬烤肉米線）", "day": "Day 5 12:00 午餐", "address": "24 P. Lê Văn Hưu, Hai Bà Trưng, Hà Nội", "info": "08:00–20:00｜Combo Obama 13萬（可講 Không lấy bia, đổi Coca）", "lat": 21.0182, "lng": 105.8542}, {"id": "M29", "cat": "food", "name": "Phở 10 Lý Quốc Sư（冷氣牛肉河粉）", "day": "Day 5 17:45 晚餐", "address": "10 P. Lý Quốc Sư, Hoàn Kiếm, Hà Nội", "info": "06:00–22:00｜5–10萬 VND｜連鎖冷氣老店", "lat": 21.0295, "lng": 105.8495}, {"id": "M30", "cat": "food", "name": "Xôi Yến（燕子糯米飯）＆ Café Giảng（雞蛋咖啡）", "day": "Day 6 11:15–12:00", "address": "35B & 39 P. Nguyễn Hữu Huân, Hoàn Kiếm", "info": "兩家就在隔壁！糯米飯 3.5–5.8萬 / 蛋咖啡 3.5–4.5萬", "lat": 21.0348, "lng": 105.854}, {"id": "M31", "cat": "food", "name": "Bún Riêu 11 Hàng Bạc（銀器街蟹膏米線）", "day": "Day 7 12:00 午餐", "address": "11 P. Hàng Bạc, Hoàn Kiếm, Hà Nội", "info": "06:00–20:00｜約 4.5萬 VND｜吃半碗留胃", "lat": 21.0344, "lng": 105.853}, {"id": "M32", "cat": "food", "name": "Duong's Restaurant（米其林告別晚宴）", "day": "Day 7 18:30 晚餐", "address": "27 Ngõ Huyện, Hoàn Kiếm, Hà Nội", "info": "11:00–22:00｜傳統套餐 38萬+15%｜+84 24 3636 4567（必訂 4 位）", "lat": 21.029, "lng": 105.847}, {"id": "M33", "cat": "shop", "name": "河中街銀樓換匯（Quốc Trinh 等）", "day": "Day 2 11:10", "address": "27-29 Hà Trung, Hoàn Kiếm, Hà Nội", "info": "認明 Đại lý đổi ngoại tệ｜每人換 US$1,100–1,400＋各配 10–15 張防水 10 萬越盾鈔", "lat": 21.0308, "lng": 105.8452}, {"id": "M34", "cat": "shop", "name": "伴手禮速通區（Hàng Gai 絲綢 / WinMart+ / Pharmacity）", "day": "Day 6 12:45", "address": "61 Hàng Gai / 21 Lãn Ông / 29 Đường Thành, Hoàn Kiếm", "info": "絲綢陶瓷、茶葉 (20 Hàng Đường)、金星膏撒隆巴斯、G7 咖啡與熟腰果一次買齊", "lat": 21.0322, "lng": 105.849}, {"id": "M35", "cat": "shop", "name": "Maison Marou 越南手工巧克力", "day": "伴手禮推薦", "address": "91A Thợ Nhuộm, Hoàn Kiếm, Hà Nội", "info": "80g 約 14–21萬 VND｜高質感手工巧克力伴手禮", "lat": 21.0252, "lng": 105.8442}], "upgrades": [{"title": "暗黑優先、天天有半套", "desc": "7 晚共排滿 8 場暗黑體驗：Mr. Spa、VAGAA 劇本殺、J Spa、紙橋薄紗／裸 K、Titan VIP（或龍宮四兄弟大泳池房）、Neko 拉城店、Tokyo VIP（或 VAGAA 二刷）、以及 Day 7 封頂帝王四手／雙飛畢業典禮。"}, {"title": "VAGAA 劇本殺提前到 Day 2 探路", "desc": "將原本重複的 Mr. Spa 精簡為 Day 1 洗塵場，Day 2（1/8 週五）下午直接先衝紙橋郡 VAGAA Massage 角色扮演劇本殺。探路好評的話，Day 6 下午（原 Tokyo VIP）或 Day 7 畢業雙飛場都能隨時二刷不同主題與制服！"}, {"title": "取消步行導遊，週六 19:00 搶裸 K 第一輪", "desc": "砍掉原週六下午 3.5 小時步行導遊，改為 14:45 J Spa 頂級 Nuru，晚餐吃清淡河粉後 19:00 準時進場紙橋郡薄紗／裸 K，搶最齊全的第一輪紅牌玩「四王選 4–8 妃」零酒精鈔票破冰遊戲。"}, {"title": "四人後勤與交通全面滿編升級", "desc": "機場接送改 9–16 人座商務車（或拆 2 台車裝 4 卡大行李箱）；市區無行李全程叫一台 GrabCar 7 人座一車到底；Nuru 名店、Sparta／Lasvegas 舞台前桌、ILY 洗頭與餐廳全數提前預約 4 人規格。"}], "preTripTips": [{"k": "電子簽證", "v": "台灣護照務必上官方網站 evisa.gov.vn 申請單次簽證（US$25），建議 2026/12 上旬四位同步送件，護照效期需至 2027/07 以後。"}, {"k": "PAI 入境前申報", "v": "抵達前 72 小時內（2027/01/05–01/07）至 prearrival.immigration.gov.vn 免費填寫，四人各自填妥並截圖保存 QR code。"}, {"k": "機場進城", "v": "1/7 18:05 落地，抓 20:30–21:00 進飯店；四人加 4 件大行李建議預約 9–16 人座商務車（或拆 2 台 4/7 人座），切勿理會航廈內拉客黑車。"}, {"k": "換匯與防水遊戲鈔", "v": "每人帶 US$1,100–1,400 全新無摺痕百元美鈔（若 KTV 打算加短鐘 S 則帶 US$1,500），Day 1 機場先換 US$100，Day 2 早上至河中街（27–29 Hà Trung）一次換齊。務必加換 40–60 張「10 萬越盾綠色塑膠鈔（100% 防水）」，KTV 塞胸口與泳池尋寶必備！"}, {"k": "全員不喝酒玩法", "v": "在 Sparta、Lasvegas、夜店與裸 K，點汽水、現打果汁、無酒精特調、水煙與豪華水果盤即可；KTV 可開啤酒給小姊姊們自己喝助興，氣氛一樣炸裂。"}, {"k": "還劍湖週末禁車", "v": "週五至週日晚上（冬季約 18:00–24:00）湖邊 16 條街禁車，週末白天湖邊也常管制；Le Chateau 飯店所在路段不在禁行區內，汽車可直達門口。"}, {"k": "四人預約鐵律", "v": "四人同時進場（VAGAA、J Spa、Neko、Titan／龍宮、Tokyo）務必提前 1–2 天用 WhatsApp／Zalo 鎖定「同時 4 間房＋至少 4–8 位技師」，並問清房費＋小費全包價。"}], "quickOverview": [{"day": "Day 1｜1/7 (四)", "daytime": "18:05 落地入住 ➔ 藥膳燉雞麵暖胃", "dark": "【暗黑①】21:45 Mr. Spa 老城洗塵半套", "night": "早睡回血蓄積週五戰力"}, {"day": "Day 2｜1/8 (五)", "daytime": "大教堂 ➔ 河中街換匯(拿防水十萬鈔) ➔ 得金烤肉米線", "dark": "【暗黑②】14:00 VAGAA 河內劇本殺（角色扮演首戰探路）", "night": "19:10 Sparta 週五女舞大秀 ➔ 22:00 1900 百大夜店"}, {"day": "Day 3｜1/9 (六)", "daytime": "10:30 ILY 越式洗頭 100 分 ➔ 12:30 1946 蟹粥火鍋", "dark": "【暗黑③】14:45 J Spa 頂級 Nuru\n【暗黑④】19:00 紙橋薄紗／裸 K（四王選 4–8 妃＋破冰遊戲）", "night": "週六雙重暗黑滿檔，裸 K 狂歡至 22:30–23:30 回飯店"}, {"day": "Day 4｜1/10 (日)", "daytime": "還劍湖週日奧黛正妹 ➔ 丁咖啡陽台 ➔ 清雲粉捲 ➔ 午睡", "dark": "【暗黑⑤】17:40 Titan VIP 大浴缸 OR 龍宮四兄弟大泳池房", "night": "21:20 Hero Club / O2 Space 鋼管女舞者＋美女 DJ 秀"}, {"day": "Day 5｜1/11 (一)", "daytime": "老城滴漏咖啡 ➔ 歐巴馬烤肉 ➔ 13:30 Sen Tài Thu 岩鹽三溫暖", "dark": "【暗黑⑥】18:30 Neko 拉城店（專門氣墊床 Nuru 旗艦）", "night": "20:50 日本街 Girl Bar（Bar Bunny/Karen 溫柔陪聊）"}, {"day": "Day 6｜1/12 (二)", "daytime": "燕子糯米飯＋Giảng 蛋咖啡 ➔ 絲綢街與伴手禮速通買齊", "dark": "【暗黑⑦】14:30 Tokyo VIP 日式滑床（或 VAGAA 二刷換新劇本）", "night": "19:45 Lasvegas Beer Club 1–2 公尺近距女舞秀"}, {"day": "Day 7｜1/13 (三)", "daytime": "睡飽打包 ➔ 蟹膏米線 ➔ 13:00 奧黛女騎士 4 人車隊(選配) ➔ Duong's 米其林", "dark": "【暗黑⑧ 封頂畢業】20:30 冠軍店「帝王四手／雙飛 NURU」", "night": "23:00 靈魂掏空滿足返抵飯店（17:15 先結清房帳）"}, {"day": "Day 8｜1/14 (四)", "daytime": "06:30 飯店早餐 ➔ 07:30 退房 ➔ 08:00 商務車赴 T2", "dark": "11:45 起飛 ➔ 15:15 平安返抵高雄", "night": "肉製品嚴禁入境台灣"}], "days": [{"id": "Day 1", "title": "Day 1｜2027-01-07（四）｜抵達河內・藥膳燉雞補氣・首晚 Mr. Spa 洗塵半套", "summary": "傍晚落地通關入住老城區五星飯店，步行吃熱呼呼的藥膳燉雞麵暖胃補氣，第一晚絕不早睡，直接去開到凌晨 04:00 的 Mr. Spa 做蒸氣共浴與半套 Nuru 洗去航程疲憊。（步行量：約 2,000–3,000 步）", "memos": ["今晚記得用 WhatsApp／微信再次向 VAGAA Massage 確認明天 1/8 14:00 四人進場房型、制服與全包價。", "確認明天 1/8 晚間 Sparta Beer Club 一樓舞台前 4 人桌訂位無誤。"], "events": [{"time": "15:00 前", "cat": "美食", "title": "高雄小港機場先吃飽", "detail": "16:15 起飛，機上餐食時間較晚或廉航不含餐，出發前先墊胃。", "meta": "交通：—"}, {"time": "18:05–19:45", "cat": "移動", "title": "內排機場 T2 入境與首晚換匯", "detail": "備妥護照、列印 e-Visa、PAI QR code → 領行李過海關。每人先換 US$100 越盾當晚使用。⚠️ 不理會航廈內主動報價的拉客司機與假 Grab 牌子。", "meta": "Sân bay Nội Bài – T2｜每人先換約 250 萬 VND"}, {"time": "19:45–20:45", "cat": "移動", "title": "搭預約商務車進城（4 人＋4 大行李）", "detail": "事先用 WhatsApp 給飯店或車行航班號，確認延誤等到 21:00 不加價。四人四箱建議訂 9–16 人座商務車或叫 2 台 GrabCar。", "meta": "約 28 km，40–60 分鐘｜商務車約 60–80 萬 VND／車（每人約 NT$180–240）"}, {"time": "20:45", "cat": "飯店", "title": "Hanoi Le Chateau Hotel & Spa 入住", "detail": "確認四兄弟房型配置。護照正本與大筆美金立刻鎖進各自房間保險箱，隨身只帶護照影本與當晚現金。", "meta": "23-25 P. Hàng Thiếc｜早餐 06:30–10:00", "mapId": "M1"}, {"time": "21:10", "cat": "美食", "title": "宵夜：藥膳燉雞麵（Mì Gà Tần 24 Hàng Bồ）", "detail": "當歸枸杞慢燉嫩雞湯麵，1 月河內夜冷（約 14°C）吃一碗立刻蓄積戰力，配熱茶（trà nóng）。備案：Phở Xào Phú Mỹ（45B Bát Đàn，牛肉炒河粉至 23:00）。", "meta": "步行 4–5 分｜4–8 萬 VND（只收現金）｜17:30–23:30", "mapId": "M21"}, {"time": "21:45–23:15", "cat": "暗黑①", "title": "首晚洗塵：Mr. Spa 老城 VIP 共浴半套", "detail": "64 Bạch Đằng 3 樓, Hoàn Kiếm。離飯店最近、營業到凌晨 04:00！提前預約 4 人各一間獨立 VIP 包廂，蒸氣烤箱排汗、雙人木桶共浴洗小頭、年輕技師精油指壓＋半套舒壓。", "meta": "Grab 7人座 5 分（3.5–5 萬）｜每人約 180–260 萬 VND｜+84 92 121 6464", "mapId": "M5"}, {"time": "23:25", "cat": "飯店", "title": "回飯店休息睡飽", "detail": "第一晚洗塵通體舒暢，明天 10:30 才出門，睡飽迎接週五「劇本殺＋女舞大秀＋百大夜店」三連發！", "meta": "Grab 7人座 5 分｜明天 09:30 前吃早餐"}]}, {"id": "Day 2", "title": "Day 2｜2027-01-08（五）｜大教堂・河中街換匯・VAGAA 劇本殺探路・Sparta 女舞秀・1900 夜店", "summary": "上午打卡大教堂、河中街換齊主力現金與防水遊戲鈔、吃米其林烤肉米線。下午 14:00 搶先探路「VAGAA 河內劇本殺」角色扮演！晚上直奔 Sparta 週五最大場女舞秀，深夜續攤 1900 百大夜店。（步行量：約 4,000–5,000 步）", "memos": ["今晚評估 VAGAA 劇本殺的滿意度，決定 Day 6 下午要維持 Tokyo VIP 還是直接訂 VAGAA 二刷！", "確認明天 1/9 10:30 ILY 洗頭（4 位）、12:30 1946 餐廳（4 位）、14:45 J Spa（4 間）與 19:00 紙橋裸 K 大包廂。"], "events": [{"time": "10:30", "cat": "景點", "title": "河內大教堂＋Nhà Chung 路", "detail": "Nhà thờ Lớn Hà Nội（40 Nhà Chung）。過年前常有女生穿奧黛拍照，平日人比週末少，輕鬆拍照散步。", "meta": "步行 10 分｜免費｜08:00–11:00", "mapId": "M2"}, {"time": "11:10", "cat": "換匯", "title": "河中街銀樓換匯＋拿防水遊戲小鈔", "detail": "27–29 Hà Trung（認明「Đại lý đổi ngoại tệ」招牌，如 Quốc Trinh）。建議每人換 US$1,100–1,400，並請老闆配給每人 10–15 張「10 萬越盾綠色塑膠鈔」當作 KTV／泳池遊戲彈藥！換完當面點清並收妥收據。", "meta": "步行 8 分｜1 TWD ≈ 820 VND｜全新百元大頭美鈔匯率最佳", "mapId": "M33"}, {"time": "11:50", "cat": "美食", "title": "午餐：得金烤肉米線（Bún Chả Đắc Kim）", "detail": "1 P. Hàng Mành。1966 年老店、米其林推薦，炭烤五花肉餅配炸春捲與清爽米線，點冰茶（trà đá）。備案：Phở 10 Lý Quốc Sư。", "meta": "步行 10–12 分｜6–9 萬 VND（只收現金）｜09:00–21:00", "mapId": "M22"}, {"time": "12:50", "cat": "休息", "title": "回飯店鎖現鈔、建立「四兄弟公費袋」", "detail": "大筆現金鎖進各自保險箱；每人交 800 萬越盾入公費袋（共 3,200 萬越盾）統一支應車資、餐費、秀場與 KTV 包廂底消。休息至 13:30。", "meta": "步行 2–3 分｜只帶下午與晚上所需現金＋護照影本"}, {"time": "14:00–16:30", "cat": "暗黑②", "title": "重點探路：VAGAA Massage 河內劇本殺（角色扮演）", "detail": "8 Ngõ 15 Trung Kính, Yên Hoà, Cầu Giấy。主打情境主題房＋制服角色扮演（教室、診療室、辦公室、電車等劇本互動）＋半套／全套服務！四兄弟各自進獨立主題房，提早一天可許願空姐、護士、女僕、水手服或奧黛。", "meta": "13:35 搭 Grab 7人座（15–20 分，6–9 萬）｜預估 300–450 萬／人（堅持現場看本人挑、付越盾）", "mapId": "M6"}, {"time": "16:45", "cat": "休息", "title": "回飯店沖澡、換裝補眠", "detail": "洗個熱水澡換上俐落長褲包鞋，補眠至 18:25。晚上帶護照影本與當晚預算（每人約 150 萬 VND），穿保暖防風外套。", "meta": "Grab 7人座約 20 分鐘"}, {"time": "19:10–21:40", "cat": "舞台秀", "title": "Sparta Beer Club：週五最大場 Angel Dancers 女舞大秀", "detail": "Tầng M, Sông Hồng Land, 165 Thái Hà, Đống Đa。800 平方公尺挑高大場地，週五場面全週最炸！入座直接講「Chúng tôi không uống rượu bia」（我們不喝酒），點炒時蔬、酥脆雞、烤牛肉、炒飯、豪華果盤配可樂與現打果汁。", "meta": "18:40 搭 Grab（25–35 分，8–12 萬）｜4人合吃含 15% 稅費約 260–380 萬｜預約 0911 165 165（指定 bàn tầng 1 sát sân khấu）", "mapId": "M16"}, {"time": "22:00–23:45", "cat": "夜店秀", "title": "1900 Le Théâtre：河內第一夜店・Coyote 辣妹鋼管熱舞", "detail": "8B Tạ Hiện, Hoàn Kiếm。全球百大夜店！懸空升降台與鋼管上身穿性感戰袍的 Coyote 女舞者火辣領舞！點可樂、Red Bull 或無酒精特調近距離賞舞。", "meta": "Grab 約 20 分（週五啤酒街禁車步行 3 分）｜活動夜男生約 30 萬（含1飲）｜21:00–02:00", "mapId": "M17"}, {"time": "23:55", "cat": "飯店", "title": "散步回飯店睡覺", "detail": "週五「劇本殺＋大舞台女舞＋百大夜店」三重感官炸裂收官！明天 10:15 出門。", "meta": "步行約 8 分鐘回飯店"}]}, {"id": "Day 3", "title": "Day 3｜2027-01-09（六）｜ILY 越式洗頭・1946 蟹粥火鍋・J Spa 頂級 Nuru・19:00 紙橋裸 K 狂歡", "summary": "週六火力全開！上午享受 100 分鐘 ILY 越式洗頭、中午吃米其林蟹粥火鍋。下午 14:45 直衝環境最頂的 J Spa 氣墊滑床；19:00 準時殺進紙橋郡薄紗／裸 K 搶第一輪紅牌玩零酒精破冰遊戲！（步行量：約 3,500–4,500 步）", "memos": ["本晚選妃順位：若四人開局先由 1 號兄弟當第一順位皇帝（或依抽籤輪值）。", "嚴守 KTV 鐵律：「先選到滿意的小姊姊、再開果盤與飲料」，不點昂貴洋酒。"], "events": [{"time": "10:30–12:10", "cat": "洗頭", "title": "ILY Head Spa：足療＋越式草本洗頭＋臉部保養（100 分）", "detail": "23 Hàng Mắm, Hoàn Kiếm（4.8★）。預約 4 位同時段「Head Spa Heal 100 分」：泡腳按腳 → 草本洗頭肩頸按摩 → 基礎臉部清潔（無掏耳修面）。備案：ILY 35A Nguyễn Hữu Huân 或 Lá Spa 38。", "meta": "步行 8–10 分｜預估 40–55 萬／人（含小費）｜WhatsApp +84 85 507 1984", "mapId": "M13"}, {"time": "12:30–13:50", "cat": "美食", "title": "午餐：1946 北門餐廳（蟹粥火鍋）", "detail": "Ngõ 3 Yên Thành, 61 P. Cửa Bắc, Ba Đình。米其林必比登懷舊古宅，招牌蟹粥火鍋（lẩu cháo cua）滋補暖身，點熱茶或現打果汁。", "meta": "Grab 10–15 分（5–6 萬）｜人均約 25 萬（可刷卡）｜+84 24 6296 1946（週末必先訂 4 位）", "mapId": "M23"}, {"time": "14:45–17:15", "cat": "暗黑③", "title": "頂級日式 Nuru：J Spa（4 人各一間，iPad 選妃＋獨立烤箱）", "detail": "168 P. Ngọc Khánh, Ba Đình。河內裝潢設施天花板！iPad 高清看照片資料選妃，每人一間豪華套房含獨立三溫暖烤箱、超大雙人浴缸共浴、溫熱日式海藻 Nuru 氣墊床波浪滑推！（建議選標準 75/90 分，雙飛留到 Day 7）", "meta": "Grab 12–15 分（5–7 萬）｜75分 170萬起 / 90分 250–270萬｜WhatsApp +84 972 267 979", "mapId": "M7"}, {"time": "17:45–18:30", "cat": "美食", "title": "晚餐：Bát Đàn 祖傳牛肉河粉（清淡墊胃）", "detail": "49 P. Bát Đàn（或直接在紙橋戰區就近吃河粉／烤肉米線，省去折返時間）。清湯牛肉河粉好消化不脹氣，準備迎戰今晚重頭戲！", "meta": "Grab 15 分｜5–6 萬 VND｜18:00–20:30", "mapId": "M24"}, {"time": "19:00–22:30", "cat": "暗黑④", "title": "週六主戰場：紙橋郡薄紗／裸 K「四王選 4–8 妃全裸群舞秀」", "detail": "19:00 準時進豪華大包廂搶第一輪最正紅牌！進場把 30–40 張「10 萬越盾小鈔」拍在桌上當遊戲獎金。必玩：骰子剝衣 → 2v2 女女無手傳鈔票 → 冰塊深谷滑行 → 乳溝盲餵水果 → 蒙眼皇帝猜妃 → 全裸電臀大賽！想開短鐘（S）由媽咪安排隔壁鐘點房，出場費進房再付給本人。", "meta": "18:45 搭 Grab 直達｜公費每人約 100–130萬；全裸坐台每女 200萬＋打賞鈔 50–100萬（短鐘 S 另計 250–300萬）", "mapId": "M8"}, {"time": "23:00", "cat": "飯店", "title": "四兄弟集結搭 Grab 7 人座回五星飯店", "detail": "若有開短鐘，先於旅館 1 樓大廳會合再一起搭車回 Le Chateau。⚠️ 提醒：1/9–1/10 金唱片獎於 VEC 舉行，深夜全市 Grab 可能略微加價。", "meta": "Grab 20–25 分（8–12 萬）｜明天 10:15 出門"}]}, {"id": "Day 4", "title": "Day 4｜2027-01-10（日）｜還劍湖奧黛正妹・丁咖啡・Titan VIP／龍宮大泳池・Hero Club DJ 秀", "summary": "週日上午看還劍湖奧黛正妹潮，丁咖啡陽台賞景吃米其林粉捲，下午回飯店補眠。傍晚展開「紙橋二選一」：Titan VIP 花瓣按摩浴缸 OR 龍宮四兄弟溫水大泳池派對！深夜殺去 Hero Club 看鋼管辣妹。（步行量：約 5,000–6,000 步）", "memos": ["Day 4 的「方案 A（各自安靜泡花瓣大浴缸）」vs「方案 B（四人合開龍宮溫水大泳池玩水）」可在出發前或 Day 2 晚上四兄弟投票決定，提前 1 天鎖定房間即可。"], "events": [{"time": "10:15–11:15", "cat": "景點", "title": "還劍湖散步：週日上午看年節奧黛正妹潮", "detail": "Hồ Hoàn Kiếm 湖西岸至湖北端廣場。過年前一個月滿街年輕越南女生穿貼身奧黛拿桃花拍照。⚠️ 遠遠欣賞即可，勿近拍或跟拍陌生人（越南《民法典》第 32 條）。", "meta": "步行 10 分｜免費｜週日湖邊禁車", "mapId": "M3"}, {"time": "11:15", "cat": "美食", "title": "丁咖啡陽台：邊喝熱蛋咖啡邊俯瞰湖景", "detail": "Café Đinh（2F, 13 Đinh Tiên Hoàng）。二樓小陽台正對還劍湖，坐 30–40 分鐘歇腳喝濃郁熱蛋咖啡。⚠️ 樓梯窄陡，小心腳步。", "meta": "步行 3 分｜蛋咖啡 2.5 萬起｜07:00–22:00", "mapId": "M25"}, {"time": "12:00", "cat": "美食", "title": "午餐：清雲祖傳粉捲（米其林必比登）", "detail": "Bánh Cuốn Gia Truyền Thanh Vân（14 P. Hàng Gà）。手工現做滑嫩粉捲配魚露與脆蔥，點冰茶。", "meta": "步行 15 分｜3–3.5 萬 VND（只收現金）｜07:00–13:30", "mapId": "M26"}, {"time": "13:00–16:45", "cat": "休息", "title": "回飯店午睡回血（或 Midori 盲人深層推拿）", "detail": "昨天週六戰力消耗大，下午回五星飯店吹暖氣徹底補眠！若想按筋骨可預約 13:15 Midori Spa（60 Ngõ Huyện，60 分 32 萬不收小費，WhatsApp +84 981 818 945）。", "meta": "步行 10 分回飯店", "mapId": "M15"}, {"time": "17:00", "cat": "美食", "title": "墊胃：東盛鱔魚冬粉（小碗）", "detail": "Miến Lươn Đông Thịnh（87 P. Hàng Điếu）。進場前先吃一小碗熱湯香酥鱔魚冬粉墊胃，不要吃太撐。", "meta": "步行 5 分｜5–6 萬 VND｜06:30–22:00", "mapId": "M27"}, {"time": "17:40–21:00", "cat": "暗黑⑤", "title": "紙橋二選一：Titan VIP 大浴缸 OR 龍宮四兄弟大泳池派對房", "detail": "★ 方案 A｜Titan VIP（175 Quan Hoa）：4 人各一間套房，木桶蒸氣＋超大雙人 Jacuzzi 玫瑰花瓣泡泡浴＋熱油 Nuru（約 150–220 萬／人；備案 50m 外 Tokyo）。\n★ 方案 B｜龍宮四兄弟 VIP 帝王大泳池房：四人同進溫水大池與 4–8 位全裸技師玩「2v2 水中騎馬扒比基尼、水中撈防水十萬鈔、人形洗車廠」，再進暗房氣墊床全套（約 380–450 萬／人）！", "meta": "17:40 搭 Grab（30–35 分，8–10 萬）｜依方案帶 300–500 萬／人（玩泳池必帶防水 10 萬鈔）", "mapId": "M9"}, {"time": "21:20–23:00", "cat": "夜店秀", "title": "Hero Club / O2 Space：鋼管辣妹熱舞・美女 DJ 電音秀", "detail": "Hero Club（42M Yên Phụ，首推不受湖邊禁車影響）或 O2 Space（18 Lương Ngọc Quyến）。常駐性感女舞者在鋼管與高台勁舞、美女 DJ 打碟，點無酒精特調或 Red Bull 近距離看秀！", "meta": "Grab 約 20 分（7–9 萬）｜每人約 20–35 萬｜Hero 21:00–03:00（+84 98 926 42 42）", "mapId": "M18"}, {"time": "23:15", "cat": "飯店", "title": "搭 Grab 7 人座回飯店（宵夜備案）", "detail": "若肚子餓可順道吃深夜河粉 Phở Thật（48 Trần Nhật Duật，18:00–05:00）。明天 10:30 出門。", "meta": "Grab 10–15 分（4–6 萬）"}]}, {"id": "Day 5", "title": "Day 5｜2027-01-11（一）｜滴漏咖啡・歐巴馬烤肉・Sen Tài Thu 岩鹽三溫暖・Neko 氣墊床・日本街 Girl Bar", "summary": "連戰四天後的黃金修復＋溫柔鄉日！上午喝滴漏咖啡吃歐巴馬烤肉，下午去 Sen Tài Thu 岩鹽三溫暖排毒復活！傍晚衝 Neko 拉城店氣墊床滑推，晚上去日本街 Girl Bar 享受日系制服小姐姐溫柔陪聊。（步行量：約 4,000–5,000 步）", "memos": ["今晚確認明天 1/12 14:30 要去「Tokyo Massage VIP」還是「VAGAA 劇本殺二刷」，提前一晚敲定 4 間房。", "確認明天 1/12 19:45 Lasvegas Beer Club 4 人舞台前桌訂位。"], "events": [{"time": "10:30–11:45", "cat": "休閒", "title": "老城法式街區漫步＋傳統滴漏咖啡", "detail": "睡到自然醒，去老宅咖啡廳 Loading T（8 Chân Cầm 二樓）或 All Day Coffee（37 Quang Trung）品嚐香濃滴漏咖啡與椰子咖啡。", "meta": "Loading T 步行 10 分｜咖啡 4–6.5 萬 VND"}, {"time": "12:00", "cat": "美食", "title": "午餐：香蓮烤肉米線（歐巴馬名店）", "detail": "Bún Chả Hương Liên（24 P. Lê Văn Hưu）。點 Combo Obama 烤肉米線＋炸海鮮春捲，把附贈啤酒換成可樂（Không lấy bia, đổi Coca）或冰茶。備案：Phở Thìn 13 Lò Đúc。", "meta": "Grab 5–8 分（3.5–5 萬）｜Combo 13 萬 VND｜08:00–20:00", "mapId": "M28"}, {"time": "13:30–16:00", "cat": "補血養生", "title": "Sen Tài Thu：帝王岩鹽三溫暖＋草本藥浴排毒", "detail": "95 phố Hàng Lọng（Grab 搜 Sen Tài Thu Trần Quốc Toản）。河內最頂級傳統草本水療！獨立包廂享受高山草藥木桶蒸浴、喜馬拉雅岩鹽熱敷與深層經絡推拿，滿血復活！", "meta": "Grab 8–10 分（4–5 萬）｜私人包廂 52–75 萬（未含 VAT）｜0325 152 966（提前訂 4 位）", "mapId": "M14"}, {"time": "16:30–17:35", "cat": "休息", "title": "回飯店沖涼換裝", "detail": "做完三溫暖全身通透舒暢，回飯店稍作休息換裝。", "meta": "Grab 10 分鐘"}, {"time": "17:45", "cat": "美食", "title": "晚餐：Phở 10 Lý Quốc Sư（清淡河粉）", "detail": "10 P. Lý Quốc Sư。有冷氣的連鎖老店，點熟牛（chín）或半熟牛（tái）河粉墊胃。備案：24 Hàng Bồ 藥膳雞麵。", "meta": "步行 10 分｜5–10 萬 VND｜06:00–22:00", "mapId": "M29"}, {"time": "18:30–20:30", "cat": "暗黑⑥", "title": "專門 Nuru 旗艦：Neko 拉城店（4 人各一間，氣墊床波浪滑）", "detail": "29 Đ. La Thành, Ô Chợ Dừa, Đống Đa（※ 注意：務必去拉城店，不要去紙橋分店 75 Trần Thái Tông）。河內名聲最響的純 Nuru 旗艦，進房可現場看 3–5 位技師挑選！充氣氣墊床厚實溫熱滑油，全身波浪滑行。", "meta": "18:30 搭 Grab（15–20 分，5–8 萬）｜75–90 分約 160–250 萬含小費｜+84 96 808 4689（前一天訂 4 間）", "mapId": "M11"}, {"time": "20:50–22:45", "cat": "日式酒吧", "title": "Kim Mã / Linh Lang 日本街：Girl Bar 溫柔鄉陪聊玩遊戲", "detail": "巴亭郡日本街（推薦：Bar Bunny 或 Bar Karen）。高雅輕鬆不吵雜，眾多穿日系制服短裙的高顏值小姐姐通曉英日語，陪聊、玩骰子、疊疊樂、猜拳！不喝酒點烏龍茶、綠茶或無酒精特調即可。", "meta": "Grab 10–15 分（4–6 萬）｜每人軟飲與坐檯低消約 60–100 萬 VND", "mapId": "M19"}, {"time": "23:00", "cat": "飯店", "title": "搭 Grab 7 人座回飯店休息", "detail": "在吧台門口叫車對車牌回老城飯店。明天 11:15 才出門，睡到飽！", "meta": "Grab 15–20 分（6–9 萬）"}]}, {"id": "Day 6", "title": "Day 6｜2027-01-12（二）｜燕子糯米飯・伴手禮速通・Tokyo VIP（或 VAGAA 二刷）・Lasvegas 近距女舞秀", "summary": "睡飽吃老城人氣糯米飯與雞蛋咖啡創始店，順路把絲綢、茶葉、藥妝、咖啡腰果伴手禮一次買齊！下午體驗純日式海藻滑床 Tokyo VIP（或 VAGAA 二刷），晚上直奔 Lasvegas 1–2 公尺超近距舞台看秀。（步行量：約 5,500–6,500 步）", "memos": ["今晚務必拍板明天 Day 7（1/13）20:30 封頂「帝王四手／雙飛 NURU」要訂哪家冠軍店（J Spa／Neko 拉城店／VAGAA 劇本殺雙飛），並立刻鎖定 4 間套房 × 8 位紅牌技師！"], "events": [{"time": "11:15", "cat": "美食", "title": "午餐：燕子糯米飯（Xôi Yến）", "detail": "35B P. Nguyễn Hữu Huân。招牌黃薑綠豆泥糯米飯（xôi xéo）配炸紅蔥、叉燒或雞絲，香氣十足。", "meta": "步行 13 分或 Grab 5 分｜3.5–5.8 萬 VND｜05:30–23:59", "mapId": "M30"}, {"time": "12:00", "cat": "美食", "title": "Café Giảng（雞蛋咖啡創始老店）", "detail": "39 P. Nguyễn Hữu Huân（就在糯米飯隔壁）。點熱蛋咖啡，綿密如提拉米蘇（生蛋黃打製，腸胃敏感者酌量）。", "meta": "步行 1–2 分｜3.5–4.5 萬 VND｜07:00–22:00", "mapId": "M30"}, {"time": "12:45–13:50", "cat": "購物", "title": "伴手禮一次速通買齊並放回飯店", "detail": "絲綢陶瓷：Hàng Gai 街（61 / 115 號）→ 茶葉：Tân Cương Xanh（20 Hàng Đường）→ 藥妝：Pharmacity（21 Lãn Ông）→ 咖啡腰果：WinMart+（29 Đường Thành）。全部提回飯店裝箱！⚠️ 嚴禁買肉類製品、生腰果、新鮮水果。", "meta": "老城區順路步行採買後回飯店", "mapId": "M34"}, {"time": "14:30–16:45", "cat": "暗黑⑦", "title": "彈性專場：Tokyo Massage VIP 日式滑床 OR VAGAA 劇本殺二刷", "detail": "★ 預設行程｜Tokyo Massage VIP（243 Quan Hoa，備案 Sakura VIP）：純日式海藻精華液氣墊床＋超大檜木桶熱水共浴，服務細緻不偷時（約 180–280 萬／人）。\n★ 二刷選項｜VAGAA 河內劇本殺（8 Ngõ 15 Trung Kính）：若 Day 2 讚爆直接二刷換新劇本與制服！", "meta": "14:05 搭 Grab（25 分，7–10 萬）｜每人帶 350–450 萬與護照影本（提前訂 4 間房）", "mapId": "M12"}, {"time": "17:15", "cat": "休息", "title": "回飯店整理戰利品、休息換裝", "detail": "把伴手禮裝進行李箱，沖澡休息至 19:00。", "meta": "Grab 約 25 分鐘"}, {"time": "19:45–21:45", "cat": "舞台秀", "title": "Lasvegas Beer Club：1–2 公尺超近距離女舞者＋歌手火熱秀", "detail": "59 Nguyễn Hoàng, Mỹ Đình, Nam Từ Liêm。全場僅約 150 人，預訂舞台正前方 4 人桌（bàn gần sân khấu），距離舞者僅 1–2 公尺！週一至週六 20:00 開演。點海鮮火鍋、烤嫩牛肉、炒麵配可樂與熱茶。", "meta": "19:15 搭 Grab（25–35 分，10–14 萬）｜每人約 25–40 萬｜PasGo 1900 6005 預約（保留 30 分）", "mapId": "M20"}, {"time": "22:00", "cat": "飯店", "title": "搭 Grab 7 人座回飯店睡覺", "detail": "提醒：1/12 中午前看天氣決定明天女騎士是否照常或 24h 前免費取消。", "meta": "Grab 25–30 分（10–14 萬）"}]}, {"id": "Day 7", "title": "Day 7｜2027-01-13（三）｜睡飽打包・奧黛女騎士 4 人車隊(選配)・Duong's 米其林・終極帝王四手雙飛", "summary": "最後一個完整日子！下午可選配拉風的「Green Sisters 奧黛女騎士 4 人車隊」（可 24h 前免費取消），傍晚結清房帳吃米其林告別晚宴，20:30 回到本趟評分第一的冠軍店攻頂「2 女侍 1 男」帝王四手雙飛！（步行量：約 3,000–4,000 步）", "memos": ["再次檢查兩／四間房間的保險箱、衣櫃與浴室，確保護照、錢包、充電器零遺漏。"], "events": [{"time": "10:30", "cat": "休息", "title": "睡飽整理大件行李", "detail": "把伴手禮與衣物打包完成，只留出明天機場要用的隨身換洗衣物。", "meta": "—"}, {"time": "12:00", "cat": "美食", "title": "午餐：銀器街蟹膏米線（Bún Riêu 11 Hàng Bạc）", "detail": "11 P. Hàng Bạc。番茄蟹膏湯米線，吃半碗就好，下午行程含點心與咖啡；12:45 回大廳等候。", "meta": "步行 10 分｜人均約 4.5 萬 VND｜06:00–20:00", "mapId": "M31"}, {"time": "13:00–17:15", "cat": "特色體驗", "title": "【選配】Green Sisters 奧黛女騎士機車遊（4 人車隊）", "detail": "穿亮麗綠色奧黛的年輕越南女騎士 1 對 1 載乘 4 位兄弟穿梭老城、還劍湖與鐵道旁，含英文導覽、一餐、咖啡與保險。⚠️ 1 月騎車風冷務必穿防風外套手套口罩；婉拒米酒說「No alcohol, thank you」；體重逾 104kg 不適合。若下雨太冷或想午睡可 24h 前免費取消。", "meta": "業者 13:00 飯店門口接送｜GetYourGuide US$32 起／人（勿訂不可退版）"}, {"time": "17:15", "cat": "飯店", "title": "沖澡換裝・提前結清房帳・確認隔天 08:00 送機車", "detail": "請飯店櫃台確認明天 08:00 機場商務送機車，並先把房帳結清（明天早上退房秒走不用排隊）。", "meta": "把明天護照機票放好"}, {"time": "18:30–20:15", "cat": "美食", "title": "米其林告別晚宴：Duong's Restaurant", "detail": "27 Ngõ Huyện（2026 米其林入選）。精緻越式傳統套餐：招牌薑黃煎鯰魚（Chả Cá Lã Vọng）配香草米線與清燉牛肉湯，點現榨果汁舉杯慶功！", "meta": "步行 10 分｜傳統套餐每人 38 萬＋15%（約 43.7 萬）｜+84 24 3636 4567（提前訂 4 位）", "mapId": "M32"}, {"time": "20:30–22:45", "cat": "暗黑⑧", "title": "【封頂畢業盛典】頂級帝王四手／雙飛 NURU（2 女侍 1 男）", "detail": "從本趟最滿意的冠軍店中任選其一：\n① J Spa（168 Ngọc Khánh，環境最奢華）\n② Neko 拉城店（29 La Thành，滑床功力最強）\n③ VAGAA 河內劇本殺（雙制服雙飛角色扮演！）\n四兄弟同時進各自旗艦套房，由 2 位高顏值女技師聯手侍奉：三人鴛鴦共浴 → 兩女氣墊床塗油滑推 → 前胸後背四手聯彈包夾衝擊！", "meta": "Grab 15–20 分（5–8 萬）｜含房費與雙倍小費每人約 380–520 萬（提前 1–2 天鎖定 4 房 × 8 技師）", "mapId": "M7"}, {"time": "23:00", "cat": "飯店", "title": "滿足返抵飯店・安心就寢", "detail": "四兄弟帶著滿分戰績美夢入睡！明天 06:30 吃早餐、08:00 出發去機場。", "meta": "Grab 15–20 分｜剩餘越盾留明天機場花完"}]}, {"id": "Day 8", "title": "Day 8｜2027-01-14（四）｜飯店早餐・內排機場 T2・滿載回憶返抵高雄", "summary": "06:30 享用最後一頓五星飯店早餐，07:30 快速退房，08:00 搭預約商務車赴機場，把剩餘越南盾在管制區花光，11:45 搭機、15:15 平安返抵高雄！（步行量：約 1,500 步）", "memos": ["再次確認無任何肉類製品（肉鬆、臘腸、河粉湯塊、Bánh Mì 25 法國麵包）、生腰果、新鮮水果或電子菸！"], "events": [{"time": "06:30", "cat": "美食", "title": "飯店早餐（備案 Bánh Mì 25）", "detail": "06:30 餐廳開門吃飽。若外帶 Bánh Mì 25（25 Hàng Cá，07:00 開）法國麵包，因含豬肉務必在越南或飛機上吃完，絕對不可帶入台灣！", "meta": "館內電梯"}, {"time": "07:30", "cat": "飯店", "title": "快速退房", "detail": "房帳昨晚已結清，交回房卡並確認行李件數。", "meta": "飯店大廳"}, {"time": "08:00", "cat": "移動", "title": "搭預約商務車前往內排機場 T2", "detail": "四位兄弟＋四件塞滿伴手禮的大行李，搭預約好的 9–16 人座商務車直達 T2 航廈。", "meta": "約 28 km，40–50 分鐘｜約 60–80 萬 VND／車"}, {"time": "08:45", "cat": "移動", "title": "報到、退稅、通關出境", "detail": "T2 三樓報到大廳（Vietjet 在 E 島，越航在 A/B/C 島）；若需辦理退稅先至海關查驗點蓋章。", "meta": "航廈內步行"}, {"time": "10:00", "cat": "美食", "title": "T2 管制區午餐＆清空越盾", "detail": "過安檢後在管制區用餐或買免稅品，把口袋剩餘越南盾花光。", "meta": "每人約 15–30 萬 VND"}, {"time": "11:45–15:15", "cat": "返程", "title": "起飛 → 15:15 平安返抵高雄小港機場", "detail": "八天七夜極致暗黑旅圓滿畢業！拿不準的伴手禮一律主動棄置或走紅線申報。", "meta": "HAN → KHH"}]}], "darkVenues": [{"name": "VAGAA Massage（河內劇本殺）★新增重點", "addr": "8 Ngõ 15 Trung Kính, Yên Hoà, Cầu Giấy", "timePrice": "14:00–00:00｜預估 300–450 萬／人", "booking": "透過中文對接／店家預約｜排在 1/8 14:00 探路；1/12 或 1/13 二刷候選", "tips": "主打 AV 情境主題房＋制服角色扮演（護士/空姐/女僕/教室等）＋全套／半套。四人直接要求獨立主題房「不拼房」，堅持現場挑人、到店付越盾。", "mapId": "M6"}, {"name": "Mr. Spa（老城 VIP 洗塵會所）", "addr": "64 Bạch Đằng 3 樓, Hoàn Kiếm", "timePrice": "09:00–04:00｜60–75 分約 180–260 萬", "booking": "+84 92 121 6464 / 0979 126 464｜排在 1/7 21:45 首晚洗塵", "tips": "離老城區最近且營業到凌晨 4 點。獨立包廂蒸氣、雙人共浴洗小頭與體位滑行。進店先確認總價含小費。", "mapId": "M5"}, {"name": "J Spa（全河內頂級日式 Nuru）", "addr": "168 P. Ngọc Khánh, Ba Đình", "timePrice": "10:00–22:00｜75分 170萬起 / 90分 250–270萬 / 雙飛 350–450萬", "booking": "WhatsApp +84 972 267 979｜排在 1/9 14:45；1/13 畢業候選", "tips": "環境設施天花板！iPad 高清選妃、房內獨立三溫暖烤箱、超大雙人浴缸共浴與海藻膠 Nuru。不要點 800 萬奢華方案，標準或雙飛即可。", "mapId": "M7"}, {"name": "紙橋郡 薄紗／裸 K（四王選妃群舞）★強化", "addr": "紙橋郡（Cầu Giấy）娛樂區", "timePrice": "19:00–02:00｜4人平攤公費每人 100–130萬；全裸坐台每女 200萬；短鐘 S 另計 250–300萬", "booking": "提前 1 天聯絡中文媽咪預留大包廂｜排在 1/9 19:00 黃金第一輪", "tips": "務必 19:00 準時進場搶第一輪紅牌！先選好 4–8 位妹子再開果盤飲料，桌上放一疊 10 萬越盾玩零酒精破冰遊戲，短鐘出場費一律進鐘點房後再給本人。", "mapId": "M8"}, {"name": "Titan VIP（超大按摩浴缸泡泡浴）", "addr": "175 Quan Hoa, Cầu Giấy", "timePrice": "11:00–02:00｜75–90 分約 150–220 萬", "booking": "排在 1/10 17:40（與龍宮泳池二選一）", "tips": "超大雙人 Jacuzzi 玫瑰花瓣泡泡浴＋木桶蒸氣＋熱油 Nuru。備案：50 公尺外 Tokyo Massage（243 Quan Hoa）。", "mapId": "M9"}, {"name": "龍宮 VIP 四兄弟大泳池房 ★四人專屬選配", "addr": "紙橋郡（Cầu Giấy）大型龍宮會所", "timePrice": "14:00–01:00｜泳池派對門票＋全套小費每人約 380–450 萬", "booking": "提前 1 天鎖定大型泳池派對包廂｜排在 1/10 17:40（與 Titan 二選一）", "tips": "四人滿編才能解鎖的極樂玩法！先在大型溫水池與 4–8 位全裸技師玩防水鈔水中遊戲、洗殘廢澡，再各自進獨立暗房做氣墊床全套。", "mapId": "M10"}, {"name": "Neko 拉城店（專門 Nuru 氣墊床旗艦）", "addr": "29 Đ. La Thành, Ô Chợ Dừa, Đống Đa", "timePrice": "10:00–02:00｜75–90 分約 160–250 萬（門票 60萬＋小費 95萬起）", "booking": "+84 96 808 4689 / nekomassage.vn｜排在 1/11 18:30；1/13 畢業候選", "tips": "專攻充氣氣墊床波浪滑推，進房可現場看 3–5 位技師挑選。⚠️ 千萬不要跑錯去紙橋分店 75 Trần Thái Tông。", "mapId": "M11"}, {"name": "Tokyo VIP / Sakura VIP（日式海藻滑床）", "addr": "243 Quan Hoa, Cầu Giấy", "timePrice": "10:00–02:00｜75–90 分約 180–280 萬", "booking": "排在 1/12 14:30（若 VAGAA 超讚可改二刷）", "tips": "純日式海藻精華液滑床＋超大檜木桶熱水共浴，技師細膩不偷時。", "mapId": "M12"}, {"name": "ILY Head Spa（越式洗頭＋保養）", "addr": "23 Hàng Mắm, Hoàn Kiếm", "timePrice": "09:00–22:00｜Heal 100 分約 40–55 萬含小費", "booking": "WhatsApp +84 85 507 1984｜排在 1/9 10:30（訂 4 位）", "tips": "足療＋草本洗頭＋肩頸按摩＋臉部清潔（無掏耳修面）。備案：35A Nguyễn Hữu Huân 或 Lá Spa 38。", "mapId": "M13"}, {"name": "Sen Tài Thu（帝王岩鹽三溫暖補血）", "addr": "95 phố Hàng Lọng (Cửa Nam)", "timePrice": "09:00–22:00｜私人包廂 52–75 萬（未含 VAT）", "booking": "0325 152 966 / 024 3223 9795｜排在 1/11 13:30（訂 4 位）", "tips": "高山草藥木桶蒸浴＋喜馬拉雅岩鹽熱敷＋經絡指壓，連玩四天後最強回血聖地。", "mapId": "M14"}, {"name": "Midori Spa（盲人深層推拿備案）", "addr": "60 Ngõ Huyện, Hoàn Kiếm", "timePrice": "最後預約 22:00｜60 分約 32 萬（不收小費）", "booking": "WhatsApp +84 981 818 945｜排在 1/10 午後備案", "tips": "視障按摩師社會企業，純經絡穴位深層放鬆，解除痠痛奇效。", "mapId": "M15"}], "vagaaQuestions": ["1. 請問 VAGAA 劇本殺現在最新價目表（門票＋小費）是多少？確定半套／全套服務都全包在裡面、沒有其他隱藏加價嗎？", "2. 我們四個男生同行，希望各自進獨立主題房（不需要跟陌生人拼房），目前有哪些劇本主題與制服（護士、空姐、女僕、水手服等）可提前預約？", "3. 到現場能不能現場看本人挑妹子（或看當天未修圖實拍班表）？如果不合眼緣可以換嗎？", "4. 如果最後一天想升級雙飛（2 女侍 1 男），價格怎麼算？費用都是到店確認後現場付越盾現金對吧？"], "ktvGames": [{"stage": "第一階段｜暖身剝衣（前 20 分鐘）", "name": "遊戲 1：單顆骰子比大小「輸的脫一件、贏的咬十萬」", "desc": "跟少爺要 4 個骰盅，四兄弟各自與身邊妹子一對一單顆骰子比大小。妹子輸了配合音樂讓兄弟親手脫一件（薄紗 → 胸罩 → 丁字褲，全裸則罰坐大腿磨蹭 30 秒）；妹子贏了由兄弟嘴唇夾一張 10 萬越盾讓她用嘴咬走！15 分鐘內全場脫光光。"}, {"stage": "第一階段｜暖身剝衣（前 20 分鐘）", "name": "遊戲 2：撲克牌「國王剝衣令」", "desc": "抽撲克牌比大小，每輪最大牌當國王，直接指定場上任意一位妹子脫一件，或指定兩位妹子站到茶几前面對面跳貼身脫衣舞。"}, {"stage": "第二階段｜全裸視覺升溫（2v2 版）", "name": "遊戲 3：雙組「2v2 女女無手傳鈔票 PK 賽」", "desc": "四兄弟分兩隊（左 2 兄弟配 2 全裸妹 vs 右 2 兄弟配 2 全裸妹），每隊發一張 20 萬越盾夾在第一位妹子乳溝。完全不能用手，只能靠胸部擠壓、肉體摩擦或嘴巴接力傳到第二位妹子胸前夾住！先成功者每人獨得 20 萬，輸隊罰坐贏家大腿熱舞 1 分鐘！"}, {"stage": "第二階段｜全裸視覺升溫（2v2 版）", "name": "遊戲 4：冰桶「深谷滑行」冰火五重天", "desc": "從包廂冰桶拿一顆冰塊，請全裸妹子仰躺沙發，由兄弟含著或手持冰塊從鎖骨一路滑過雙峰、小腹到大腿內側，冰火刺激感讓全場尖叫沸騰。"}, {"stage": "第二階段｜全裸視覺升溫（2v2 版）", "name": "遊戲 5：人體水果盤「乳溝盲餵接力」", "desc": "把葡萄、櫻桃放進全裸妹子乳溝，妹子不能用手挺胸湊到兄弟嘴邊讓你直接咬走；香蕉或西瓜條則讓兩位妹子各咬一端女女嘴對嘴搶食，贏者拿 10 萬打賞。"}, {"stage": "第三階段｜挑人開短鐘前總驗收", "name": "遊戲 6：「蒙眼皇帝」盲測猜妃", "desc": "四兄弟輪流坐沙發中央蒙上眼睛，另外三位兄弟隨機指派 3–4 位全裸妹子輪流上前用胸部貼臉、坐大腿搖擺（Lap Dance）或親吻脖子 20 秒。摘下眼罩猜是誰服務，順便盲測誰身材最真材實料、互動最主動！"}, {"stage": "第三階段｜挑人開短鐘前總驗收", "name": "遊戲 7：Vinahouse「全裸電臀大賽（Twerk Battle）」", "desc": "手機連藍牙放出越南慢搖（搜尋 Vinahouse Nonstop / Nhạc Sàn Cực Mạnh），所有全裸妹子茶几前一字排開背對你們狂搖 1 分鐘，四兄弟手拿 10 萬越盾，誰搖最騷直接拍在屁股上或塞大腿襪，體力最好者一目了然！"}], "poolGames": [{"name": "2v2 水中騎馬打仗（猜拳扒比基尼）", "desc": "四兄弟分成兩組 2v2，在溫水池裡各自背起一位穿薄透比基尼的技師互相推擠或猜拳，輸隊技師當場在水裡脫掉上半身或下半身泳衣，直到全池一絲不掛！"}, {"name": "「水中撈金」防水鈔深水尋寶", "desc": "拿出 8–10 張 100% 防水的 10 萬越盾塑膠鈔撒進溫水按摩池，或貼在四兄弟水下胸口與大腿，讓全裸技師潛水用嘴與身體貼著你們把鈔票夾起來，夾到幾張就歸她！"}, {"name": "「人形洗車廠」泡泡浴刷背大賽", "desc": "四兄弟坐池邊，讓技師在全身與雙峰搓出大量泡沫，禁止用手掌，只能用塗滿泡泡的胸部、臀部與大腿在你們前胸後背來回「洗車」滑動。"}], "ironRules": ["輪流當皇帝選妃制：出發前抽籤排定 1、2、3、4 號兄弟：Day 2 VAGAA（1號先選）➔ Day 3 週六裸K（2號先選）➔ Day 4 Titan/龍宮（3號先選）➔ Day 7 畢業雙飛（4號先選），絕對公平不傷感情！", "開房位置：KTV 若決定加開短鐘（S，約 60–90 分鐘／1 炮），由媽咪安排店樓上或步行 3 分鐘內合作精品鐘點房（4 間房費由公費袋支應），完事一起搭 7 人座回五星飯店睡覺。", "費用絕對拆開付：包廂內只結清「包廂費、果盤飲料、媽咪少爺小費、妹子全裸坐台費」。短鐘出場費（250–300 萬 VND）一律等進鐘點房洗完鴛鴦浴上床前，再親手交給小姊姊本人！", "防護與集結回報：全程使用台灣自備習慣尺寸保險套與水溶性潤滑液；各自帶開前於 LINE 群組約定「完事至旅館 1 樓大廳集合」，四人到齊一同搭車返抵飯店。"], "clubs": [{"name": "Sparta Beer Club（週五最大場女舞秀）", "addr": "Tầng M, 165 Thái Hà, Đống Đa", "hours": "08:00–23:59｜秀約 20:00 開演", "price": "無門票；4人合菜＋無酒精約 260–380萬", "tips": "出發前 1 週撥 0911 165 165 訂「bàn tầng 1 sát sân khấu」（排 1/8 五）。", "mapId": "M16"}, {"name": "1900 Le Théâtre（河內第一百大夜店）", "addr": "8B Tạ Hiện, Hoàn Kiếm", "hours": "週五六 21:00–02:00（22:30 後最炸）", "price": "平日免費；活動夜男生約 30萬（含1飲）", "tips": "懸空舞台 Coyote 鋼管領舞！點可樂、Red Bull 或無酒精特調（排 1/8 深夜）。", "mapId": "M17"}, {"name": "Hero Club / O2 Space（辣妹鋼管 DJ 秀）", "addr": "42M Yên Phụ / 18 Lương Ngọc Quyến", "hours": "Hero 21:00–03:00 / O2 20:00–02:00", "price": "每人約 20–35 萬 VND", "tips": "常駐鋼管女舞者＋美女 DJ。Hero 不受週日湖邊禁車影響較方便（排 1/10 深夜）。", "mapId": "M18"}, {"name": "Kim Mã / Linh Lang 日本街 Girl Bar", "addr": "巴亭郡 Linh Lang / Kim Mã", "hours": "19:30–01:00", "price": "軟飲低消＋坐檯約 60–100 萬", "tips": "推薦 Bar Bunny / Bar Karen。日系短裙小姐姐親切陪聊玩遊戲（排 1/11 一）。", "mapId": "M19"}, {"name": "Lasvegas Beer Club（1–2m 近距舞者秀）", "addr": "59 Nguyễn Hoàng, Mỹ Đình", "hours": "週一至六 20:00 開演（週日休）", "price": "無門票；每人約 25–40 萬", "tips": "PasGo App 或 1900 6005 預約「bàn gần sân khấu」（保留 30 分，排 1/12 二）。", "mapId": "M20"}, {"name": "文化備案：昇龍水上木偶 / Lune 竹馬戲", "addr": "57B Đinh Tiên Hoàng / 42 Tràng Tiền", "hours": "木偶多場 / 竹馬戲 18:00", "price": "木偶 10–20萬 / 竹馬戲 80–175萬", "tips": "大雨轉室內文化秀純備案（Lune 場內禁拍照）。", "mapId": "M4"}], "foods": [{"name": "Mì Gà Tần 24 Hàng Bồ", "dish": "藥膳燉雞麵", "addr": "24 P. Hàng Bồ", "price": "17:30–23:30｜4–8萬", "when": "1/7 宵夜；1/11 備案", "mapId": "M21"}, {"name": "Phở Xào Phú Mỹ", "dish": "牛肉炒河粉", "addr": "45B P. Bát Đàn", "price": "08:00–23:00｜3–6.6萬", "when": "1/7 宵夜備案（可能週三休）"}, {"name": "Bún Chả Đắc Kim", "dish": "炭烤肉米線（米其林）", "addr": "1 P. Hàng Mành", "price": "09:00–21:00｜6–9萬", "when": "1/8 午餐", "mapId": "M22"}, {"name": "Phở 10 Lý Quốc Sư", "dish": "牛肉河粉（冷氣）", "addr": "10 P. Lý Quốc Sư", "price": "06:00–22:00｜5–10萬", "when": "1/11 晚餐；1/8 備案", "mapId": "M29"}, {"name": "1946 Cửa Bắc", "dish": "蟹粥火鍋（米其林）", "addr": "Ngõ 3 Yên Thành, 61 Cửa Bắc", "price": "10:30–22:30｜人均 25萬", "when": "1/9 午餐 12:30（必訂4位）", "mapId": "M23"}, {"name": "Phở Gia Truyền Bát Đàn", "dish": "清湯祖傳牛肉河粉", "addr": "49 P. Bát Đàn", "price": "06–10, 18–20:30｜5–6萬", "when": "1/9 晚餐墊胃", "mapId": "M24"}, {"name": "Café Đinh", "dish": "陽台熱蛋咖啡", "addr": "2F, 13 Đinh Tiên Hoàng", "price": "07:00–22:00｜2.5萬起", "when": "1/10 上午看還劍湖", "mapId": "M25"}, {"name": "Bánh Cuốn Thanh Vân", "dish": "米其林手工粉捲", "addr": "14 P. Hàng Gà", "price": "07:00–13:30｜3–3.5萬", "when": "1/10 午餐", "mapId": "M26"}, {"name": "Miến Lươn Đông Thịnh", "dish": "香酥鱔魚冬粉", "addr": "87 P. Hàng Điếu", "price": "06:30–22:00｜5–6萬", "when": "1/10 17:00 小碗墊胃", "mapId": "M27"}, {"name": "Phở Thật", "dish": "深夜牛肉河粉", "addr": "48 P. Trần Nhật Duật", "price": "18:00–05:00｜3.5–6萬", "when": "深夜夜店散場宵夜備案"}, {"name": "Bún Chả Hương Liên", "dish": "歐巴馬烤肉米線", "addr": "24 P. Lê Văn Hưu", "price": "08:00–20:00｜Combo 13萬", "when": "1/11 午餐（啤酒換可樂）", "mapId": "M28"}, {"name": "Xôi Yến", "dish": "燕子黃薑糯米飯", "addr": "35B P. Nguyễn Hữu Huân", "price": "05:30–23:59｜3.5–5.8萬", "when": "1/12 午餐", "mapId": "M30"}, {"name": "Café Giảng", "dish": "雞蛋咖啡創始店", "addr": "39 P. Nguyễn Hữu Huân", "price": "07:00–22:00｜3.5–4.5萬", "when": "1/12 午茶", "mapId": "M30"}, {"name": "Bún Riêu 11 Hàng Bạc", "dish": "番茄蟹膏湯米線", "addr": "11 P. Hàng Bạc", "price": "06:00–20:00｜約 4.5萬", "when": "1/13 午餐（吃半碗）", "mapId": "M31"}, {"name": "Duong's Restaurant", "dish": "米其林傳統套餐／烤魚", "addr": "27 Ngõ Huyện", "price": "11:00–22:00｜38萬+15%", "when": "1/13 告別晚餐（訂4位）", "mapId": "M32"}, {"name": "Bánh Mì 25", "dish": "越式法國麵包", "addr": "25 P. Hàng Cá", "price": "07:00–21:00｜3.5–4.5萬", "when": "1/14 備案（含豬肉禁入台灣）"}, {"name": "其他精選備案", "dish": "薑黃鯰魚 / 烤牛 / 海鮮", "addr": "Chả Cá Thăng Long (6B Đường Thành) / Gầm Cầu 1A / Ốc Vi Saigon (21 Gia Ngư)", "price": "人均 15–50 萬 VND", "when": "臨時想換口味優質清單"}], "souvenirs": [{"item": "即溶咖啡（G7 / Trung Nguyên）", "shop": "WinMart+ 29 Đường Thành", "price": "G7 21包約 9萬", "note": "輕巧好分送辦公室"}, {"item": "Cộng 椰子咖啡即溶包", "shop": "Cộng Cà Phê 27 Nhà Thờ", "price": "12包約 7萬", "note": "台灣少見人氣伴手禮"}, {"item": "Thái Nguyên 綠茶、蓮花茶", "shop": "Tân Cương Xanh 20 Hàng Đường", "price": "100g 約 3.5–6.7萬", "note": "茶葉每人限帶 1 kg"}, {"item": "烘焙帶皮腰果、果乾、椰子糖", "shop": "WinMart / 同春市場", "price": "腰果 500g 約 25.6萬", "note": "僅限烘焙熟腰果，生腰果禁止"}, {"item": "Marou 越南手工巧克力", "shop": "Maison Marou 91A Thợ Nhuộm", "price": "80g 約 14–21萬", "note": "質感極佳高檔伴手禮"}, {"item": "絲巾、刺繡、Bát Tràng 陶瓷", "shop": "Hàng Gai 街 61/115、Hanoia 38 Hàng Đào", "price": "茶具組 75–95萬", "note": "送禮體面，易碎妥善包覆"}, {"item": "金星膏、白虎膏、撒隆巴斯", "shop": "Pharmacity 21 Lãn Ông", "price": "Salonpas 20片 2.5–2.9萬", "note": "非處方藥每種限 12 盒、合計 36 盒"}], "budgets": [{"cat": "暗黑半套／劇本殺（平日 6 場）", "vnd": "1,100萬–1,550萬", "twd": "NT$13,400–18,900", "detail": "Mr. Spa、VAGAA、J Spa、Titan(或龍宮)、Neko、Tokyo VIP，含小費每場約 160–350萬"}, {"cat": "紙橋郡薄紗／裸 K（週六重頭戲）", "vnd": "250萬–450萬", "twd": "NT$3,050–5,500", "detail": "4人均攤包廂果盤媽咪＋1–2位全裸熱舞＋打賞鈔（短鐘 S 另計 250–300萬）"}, {"cat": "終極畢業場：帝王四手／雙飛 NURU", "vnd": "380萬–520萬", "twd": "NT$4,630–6,340", "detail": "1/13 最後一晚冠軍店 2 女侍 1 男含雙倍小費"}, {"cat": "歌舞秀、百大夜店與日本街 Girl Bar", "vnd": "190萬–300萬", "twd": "NT$2,320–3,660", "detail": "Sparta＋Lasvegas 舞台前 4 人晚餐、1900、Hero Club、日本街 Girl Bar（皆無酒精）"}, {"cat": "洗頭、帝王三溫暖與奧黛女騎士", "vnd": "175萬–215萬", "twd": "NT$2,130–2,620", "detail": "ILY 100分洗頭、Sen Tài Thu 私人包廂、Green Sisters（US$32，不參加省 NT$1,024）"}, {"cat": "餐飲、7 人座 Grab、機場商務車、雜支", "vnd": "260萬–375萬", "twd": "NT$3,170–4,570", "detail": "4人平攤商務接送與 Grab 7 人座、米其林餐廳與小吃"}, {"cat": "行前固定規費（簽證＋eSIM）", "vnd": "90萬–105萬", "twd": "NT$1,100–1,280", "detail": "e-Visa US$25 線上刷卡＋8 天吃到飽 eSIM"}, {"cat": "【每人現金＋刷卡總計】（不含機酒）", "vnd": "2,445萬–3,515萬", "twd": "NT$29,800–42,870", "detail": "建議每人帶 US$1,100–1,400 全新美鈔（若開短鐘 S 帶 US$1,500）；公費袋每人先繳 800 萬 VND", "total": true}], "phrases": [{"zh": "我們不喝酒", "vi": "Chúng tôi không uống rượu bia.", "use": "進 Sparta、Lasvegas、KTV 開場必說"}, {"zh": "啤酒換成可樂", "vi": "Không lấy bia, đổi Coca.", "use": "吃歐巴馬套餐換飲料用"}, {"zh": "不要濕毛巾和花生", "vi": "Không lấy khăn lạnh và lạc.", "use": "省掉餐廳／秀場隱藏小額加價"}, {"zh": "請給我看菜單 / 多少錢？", "vi": "Cho tôi xem thực đơn. / Bao nhiêu tiền?", "use": "先看價目再點餐防灌單"}, {"zh": "舞台前的桌子", "vi": "bàn tầng 1 sát sân khấu / bàn gần sân khấu", "use": "Sparta / Lasvegas 訂位必備關鍵字"}, {"zh": "跳起來！/ 脫掉！", "vi": "Nhảy đi!（乃滴）/ Cởi ra!（給啦）", "use": "KTV 零酒精炒熱氣氛神詞"}, {"zh": "親一個！/ 超正！", "vi": "Hôn!（轟）/ Đẹp quá!（點瓜）", "use": "誇獎妹子與玩遊戲互動必備"}, {"zh": "慢一點（坐機車）", "vi": "Chậm thôi.", "use": "1/13 搭奧黛女騎士機車時用"}, {"zh": "不用了，謝謝", "vi": "Không, cảm ơn.", "use": "拒絕街頭推銷、搭訕與陌生拉客"}], "checklist": [{"id": "c1", "when": "2026/12 上旬", "task": "四人同步至官網 evisa.gov.vn 申請越南單次電子簽證（US$25），並確認四位飯店房型皆在 Hanoi Le Chateau Hotel & Spa。"}, {"id": "c2", "when": "2026/12 底前", "task": "決定 1/13 下午是否保留 Green Sisters 奧黛女騎士（4 位）；若參加於 GetYourGuide 訂 13:00 梯次（24h 前免費取消），傳飯店地址給業者。"}, {"id": "c3", "when": "出發前 1–2 週", "task": "私訊確認 VAGAA 劇本殺最新價目表、主題房型與 1/8 14:00 4 人獨立包房預約；同步買好旅平險（若搭機車確認涵蓋理賠）。"}, {"id": "c4", "when": "出發前 1 週", "task": "直撥 0911 165 165 訂 Sparta 1/8（五）4 人舞台前桌（bàn tầng 1 sát sân khấu）；用 PasGo 訂 Lasvegas 1/12（二）4 人舞台前桌（bàn gần sân khấu）。"}, {"id": "c5", "when": "出發前 1 週", "task": "預約 1946 餐廳（1/9 12:30 4 位）、Duong's 餐廳（1/13 18:30 4 位），並向飯店／車行預訂 1/7 接機與 1/14 送機 9–16 人座商務車。"}, {"id": "c6", "when": "2027/01/05–07", "task": "抵達前 72 小時內，四人各自上 prearrival.immigration.gov.vn 完成免費 PAI 申報並截圖保存 QR code。"}, {"id": "c7", "when": "暗黑場前一天", "task": "務必提前 1 天用 WhatsApp／Zalo 鎖定「4 間房＋至少 4–8 位技師」：1/7 確認 VAGAA → 1/8 確認 ILY(4位)＋J Spa(4間)＋紙橋裸K → 1/9 確認 Titan/龍宮 → 1/10 確認 Sen Tài Thu＋Neko → 1/11 確認 Tokyo/VAGAA二刷 → 1/12 鎖定 1/13 畢業場 4 房 × 8 技師雙飛！"}, {"id": "c8", "when": "行前打包清單", "task": "全新百元大頭美鈔 US$1,100–1,500／人、護照正本＋影本 2 份、台灣自備習慣尺寸保險套與水溶性潤滑液、保暖防風外套、手套圍巾、N95/KF94 口罩（1月空污）、耳塞（夜店用）、長褲包鞋、常備腸胃藥與 B 群、手機先載好 Grab App 與 Vinahouse 慢搖歌單。"}]};
+    let currentMipanTab = 'overview';
+    let currentDayFilter = 'all';
+    let currentMipanMapCat = 'all';
+    let mipanMap = null;
+    const mipanMarkers = {};
+
+    const mipanZoomPresets = {
+      all: { center: [21.028, 105.822], zoom: 12 },
+      oldquarter: { center: [21.032, 105.849], zoom: 15 },
+      caugiay: { center: [21.028, 105.792], zoom: 14 },
+      badinh: { center: [21.025, 105.824], zoom: 14 }
+    };
+
+    const mipanCatColor = {
+      hotel: '#d97706',
+      dark: '#e11d48',
+      club: '#9333ea',
+      food: '#059669',
+      shop: '#0284c7'
+    };
+
+    const mipanCatLabel = {
+      hotel: '飯店/景點',
+      dark: '暗黑/養生',
+      club: '秀場/夜店',
+      food: '精選美食',
+      shop: '換匯/伴手禮'
+    };
+
+    function escHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function initMipanMap() {
+      if (mipanMap) return;
+      const el = document.getElementById('mipan-map');
+      if (!el) return;
+      mipanMap = L.map('mipan-map', { scrollWheelZoom: true }).setView(mipanZoomPresets.all.center, mipanZoomPresets.all.zoom);
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+        attribution: 'Tiles &copy; Esri',
+        maxZoom: 18
+      }).addTo(mipanMap);
+      renderMipanMapMarkers();
+    }
+
+    function renderMipanMapMarkers() {
+      if (!mipanMap) return;
+      Object.values(mipanMarkers).forEach(m => mipanMap.removeLayer(m));
+      for (const k in mipanMarkers) delete mipanMarkers[k];
+
+      mipanData.places.forEach((p, idx) => {
+        if (currentMipanMapCat !== 'all' && p.cat !== currentMipanMapCat) return;
+        const color = mipanCatColor[p.cat] || '#475569';
+        const icon = L.divIcon({
+          className: '',
+          html: `<div class="custom-pin" style="width:26px;height:26px;background:${color};">${idx + 1}</div>`,
+          iconSize: [26, 26],
+          iconAnchor: [13, 13],
+          popupAnchor: [0, -14]
+        });
+        const marker = L.marker([p.lat, p.lng], { icon }).addTo(mipanMap);
+        const safeAddr = p.address.replace(/'/g, "\\'");
+        marker.bindPopup(`
+          <div style="font-family: Inter, 'Noto Sans TC', sans-serif;">
+            <div style="font-size:11px;font-weight:700;color:${color};margin-bottom:2px;">${mipanCatLabel[p.cat]} · ${escHtml(p.day)}</div>
+            <div style="font-size:14px;font-weight:700;color:#0f172a;line-height:1.3;margin-bottom:4px;">${escHtml(p.name)}</div>
+            <div style="font-size:12px;color:#334155;background:#f8fafc;padding:6px 8px;border-radius:6px;border:1px solid #e2e8f0;margin-bottom:6px;">
+              <strong>地址：</strong>${escHtml(p.address)}<br/>
+              <strong>資訊：</strong>${escHtml(p.info)}
+            </div>
+            <button type="button" onclick="copyText('${safeAddr}', '已複製地址')" style="width:100%;padding:6px 8px;font-size:11px;font-weight:600;background:#e11d48;color:#fff;border:none;border-radius:6px;cursor:pointer;">複製越文地址（Grab 用）</button>
+          </div>
+        `);
+        mipanMarkers[p.id] = marker;
+      });
+    }
+
+    function focusMipanMap(mapId) {
+      const p = mipanData.places.find(x => x.id === mapId);
+      if (!p) return;
+      if (currentMipanMapCat !== 'all' && currentMipanMapCat !== p.cat) {
+        currentMipanMapCat = 'all';
+        renderMipanMapMarkers();
+      }
+      document.getElementById('mipan-map-section').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (mipanMap) {
+        mipanMap.setView([p.lat, p.lng], 15, { animate: true });
+        setTimeout(() => {
+          if (mipanMarkers[mapId]) mipanMarkers[mapId].openPopup();
+        }, 300);
+      }
+    }
+
+    function setMipanDay(d) {
+      currentDayFilter = d;
+      renderMipanSection();
+    }
+
+    function renderMipanSection() {
+      const root = document.getElementById('mipan-dynamic-root');
+      if (!root) return;
+      let html = '';
+
+      if (currentMipanTab === 'overview') {
+        html += `
+          <div class="space-y-4">
+            <h3 class="text-lg font-bold text-slate-900">壹、四人滿編四大關鍵升級</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+              ${mipanData.upgrades.map((u, i) => `
+                <div class="bg-white rounded-2xl border border-rose-200/80 p-4 shadow-sm space-y-1.5">
+                  <div class="text-sm font-bold text-rose-900">0${i+1}. ${escHtml(u.title)}</div>
+                  <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${escHtml(u.desc)}</p>
+                </div>
+              `).join('')}
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-900 pt-2">出發前必看 7 大重點</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              ${mipanData.preTripTips.map(t => `
+                <div class="bg-amber-50/70 rounded-xl border border-amber-200 p-3.5 space-y-1">
+                  <div class="text-xs sm:text-sm font-bold text-amber-950">${escHtml(t.k)}</div>
+                  <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${escHtml(t.v)}</p>
+                </div>
+              `).join('')}
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-900 pt-2">貳、8 天 7 夜總覽速查</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              ${mipanData.quickOverview.map(d => `
+                <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-2">
+                  <div class="font-bold text-slate-900 text-sm border-b border-slate-100 pb-1.5">${escHtml(d.day)}</div>
+                  <div class="text-xs text-slate-600"><span class="font-semibold text-slate-800">白天：</span>${escHtml(d.daytime)}</div>
+                  <div class="text-xs text-rose-700 font-semibold whitespace-pre-line">${escHtml(d.dark)}</div>
+                  <div class="text-xs text-indigo-700"><span class="font-semibold">晚間／收尾：</span>${escHtml(d.night)}</div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      } else if (currentMipanTab === 'schedule') {
+        const dayBtns = ['all', 'Day 1', 'Day 2', 'Day 3', 'Day 4', 'Day 5', 'Day 6', 'Day 7', 'Day 8'];
+        html += `
+          <div class="bg-white rounded-2xl border border-slate-200 p-3 flex flex-wrap gap-1.5 shadow-sm">
+            ${dayBtns.map(d => `
+              <button type="button" onclick="setMipanDay('${d}')" class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${currentDayFilter === d ? 'bg-rose-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">
+                ${d === 'all' ? '全部 8 天' : d}
+              </button>
+            `).join('')}
+          </div>
+        `;
+
+        mipanData.days.filter(d => currentDayFilter === 'all' || d.id === currentDayFilter).forEach(day => {
+          html += `
+            <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+              <div class="bg-slate-900 text-white p-4 sm:p-5 space-y-1">
+                <h3 class="text-sm sm:text-base font-bold">${escHtml(day.title)}</h3>
+                <p class="text-xs text-slate-300 leading-relaxed">${escHtml(day.summary)}</p>
+              </div>
+              <div class="divide-y divide-slate-100">
+                ${day.events.map(ev => {
+                  const isDark = ev.cat.includes('暗黑');
+                  const catBadge = isDark ? 'bg-rose-100 text-rose-800 border-rose-200' : (ev.cat.includes('秀') || ev.cat.includes('酒吧') ? 'bg-purple-100 text-purple-800 border-purple-200' : 'bg-slate-100 text-slate-700 border-slate-200');
+                  return `
+                    <div class="p-4 sm:p-5 flex flex-col sm:flex-row gap-3 ${isDark ? 'bg-rose-50/40' : ''}">
+                      <div class="sm:w-28 shrink-0 flex sm:flex-col items-center sm:items-start gap-2">
+                        <span class="font-mono text-xs sm:text-sm font-bold text-slate-900">${escHtml(ev.time)}</span>
+                        <span class="px-2 py-0.5 rounded-full text-[11px] font-bold border ${catBadge}">${escHtml(ev.cat)}</span>
+                      </div>
+                      <div class="flex-1 space-y-1.5 min-w-0">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                          <h4 class="font-bold text-slate-900 text-sm sm:text-base">${escHtml(ev.title)}</h4>
+                          ${ev.mapId ? `<button type="button" onclick="focusMipanMap('${ev.mapId}')" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-rose-50 text-rose-700 hover:bg-rose-100 text-xs font-semibold transition"><i data-lucide="map-pin" class="w-3.5 h-3.5"></i><span>地圖定位</span></button>` : ''}
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed whitespace-pre-line">${escHtml(ev.detail)}</p>
+                        <div class="text-xs text-slate-500 bg-slate-50 rounded-lg px-3 py-1.5 border border-slate-200/70">${escHtml(ev.meta)}</div>
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+              <div class="bg-amber-50 border-t border-amber-200 p-3.5 sm:p-4 space-y-1">
+                ${day.memos.map(m => `<div class="text-xs text-amber-950 font-medium">★ 當日備忘：${escHtml(m)}</div>`).join('')}
+              </div>
+            </section>
+          `;
+        });
+      } else if (currentMipanTab === 'venues') {
+        const vagaaAll = mipanData.vagaaQuestions.join('\n').replace(/'/g, "\\'");
+        html += `
+          <div class="space-y-4">
+            <h3 class="text-lg font-bold text-slate-900">肆、暗黑名店・洗頭與養生總覽（11 家）</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${mipanData.darkVenues.map(v => {
+                const safeAddr = v.addr.replace(/'/g, "\\'");
+                return `
+                  <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm flex flex-col justify-between gap-3">
+                    <div class="space-y-2">
+                      <h4 class="font-bold text-slate-900 text-base">${escHtml(v.name)}</h4>
+                      <div class="text-xs text-slate-600 bg-slate-50 rounded-xl p-2.5 border border-slate-200/70 space-y-1">
+                        <div><strong>地址：</strong>${escHtml(v.addr)}</div>
+                        <div><strong>價位：</strong><span class="text-rose-700 font-semibold">${escHtml(v.timePrice)}</span></div>
+                        <div><strong>預約：</strong>${escHtml(v.booking)}</div>
+                      </div>
+                      <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${escHtml(v.tips)}</p>
+                    </div>
+                    <div class="flex gap-2 pt-2 border-t border-slate-100">
+                      <button type="button" onclick="copyText('${safeAddr}', '已複製地址')" class="flex-1 py-2 rounded-xl bg-indigo-50 text-indigo-700 hover:bg-indigo-100 text-xs font-semibold">複製地址</button>
+                      ${v.mapId ? `<button type="button" onclick="focusMipanMap('${v.mapId}')" class="px-3 py-2 rounded-xl bg-rose-50 text-rose-700 hover:bg-rose-100 text-xs font-semibold">地圖定位</button>` : ''}
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <div class="bg-rose-50 border border-rose-200 rounded-2xl p-4 sm:p-5 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h4 class="font-bold text-rose-950 text-sm sm:text-base">私訊預約 VAGAA 河內劇本殺必問 4 題（直接複製發問防踩雷）</h4>
+                <button type="button" onclick="copyText('${vagaaAll}', '已複製 VAGAA 必問 4 題')" class="px-3 py-1.5 rounded-lg bg-rose-600 text-white text-xs font-bold hover:bg-rose-500">一鍵複製全部 4 題</button>
+              </div>
+              <div class="space-y-2 text-xs sm:text-sm text-rose-950">
+                ${mipanData.vagaaQuestions.map(q => `<div class="bg-white rounded-xl p-3 border border-rose-200/80">${escHtml(q)}</div>`).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (currentMipanTab === 'games') {
+        const openerText = '我們四兄弟今天不喝酒，桌上的果盤跟啤酒開給小姊姊們自己喝助興！桌上這疊鈔票全部是今晚的遊戲獎金，誰跳舞最瘋、脫得最乾脆、玩遊戲最放得開，這疊錢全部塞進妳們口袋！';
+        html += `
+          <div class="space-y-5">
+            <div class="bg-amber-50 border border-amber-300 rounded-2xl p-4 sm:p-5 space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h3 class="font-bold text-amber-950 text-base">進包廂對媽媽桑的開場必勝話術</h3>
+                <button type="button" onclick="copyText('${openerText}', '已複製開場必勝話術')" class="px-3 py-1.5 rounded-lg bg-amber-600 text-white text-xs font-bold">複製話術</button>
+              </div>
+              <p class="text-xs sm:text-sm text-amber-900">進包廂坐定，直接把 30–40 張「10 萬越盾綠色塑膠小鈔」啪一聲拍在茶几正中央，請中文媽媽桑翻譯：</p>
+              <div class="bg-white rounded-xl p-3.5 border border-amber-200 text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed">「${escHtml(openerText)}」</div>
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-900">伍、四兄弟零酒精 KTV 破冰 7 大遊戲</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+              ${mipanData.ktvGames.map(g => `
+                <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-1.5">
+                  <span class="inline-block px-2 py-0.5 rounded bg-rose-50 text-rose-700 text-[11px] font-bold">${escHtml(g.stage)}</span>
+                  <h4 class="font-bold text-slate-900 text-sm sm:text-base">${escHtml(g.name)}</h4>
+                  <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${escHtml(g.desc)}</p>
+                </div>
+              `).join('')}
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-900">龍宮 VIP 大泳池房：3 大水上破冰玩法（100% 防水鈔）</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+              ${mipanData.poolGames.map(g => `
+                <div class="bg-sky-50/70 rounded-2xl border border-sky-200 p-4 space-y-1.5">
+                  <h4 class="font-bold text-sky-950 text-sm">${escHtml(g.name)}</h4>
+                  <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${escHtml(g.desc)}</p>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="bg-slate-900 text-white rounded-2xl p-4 sm:p-5 space-y-2.5">
+              <h3 class="font-bold text-amber-300 text-base">四兄弟選妃輪值表＆短鐘（S）開房四大鐵律</h3>
+              <ul class="space-y-2 text-xs sm:text-sm text-slate-200 leading-relaxed">
+                ${mipanData.ironRules.map(r => `<li class="bg-white/5 rounded-xl p-3 border border-white/10">▪ ${escHtml(r)}</li>`).join('')}
+              </ul>
+            </div>
+          </div>
+        `;
+      } else if (currentMipanTab === 'food') {
+        html += `
+          <div class="space-y-5">
+            <h3 class="text-lg font-bold text-slate-900">一、無酒精看妹跳舞與夜生活總表（6 場域）</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+              ${mipanData.clubs.map(c => {
+                const safeAddr = c.addr.replace(/'/g, "\\'");
+                return `
+                  <div class="bg-white rounded-2xl border border-purple-200/80 p-4 shadow-sm flex flex-col justify-between gap-2.5">
+                    <div class="space-y-1.5">
+                      <h4 class="font-bold text-purple-950 text-sm sm:text-base">${escHtml(c.name)}</h4>
+                      <div class="text-xs text-slate-600"><strong>地址：</strong>${escHtml(c.addr)}</div>
+                      <div class="text-xs text-slate-600"><strong>時間與消費：</strong>${escHtml(c.hours)}｜<span class="font-semibold text-purple-700">${escHtml(c.price)}</span></div>
+                      <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${escHtml(c.tips)}</p>
+                    </div>
+                    <div class="flex gap-2 pt-2 border-t border-slate-100">
+                      <button type="button" onclick="copyText('${safeAddr}', '已複製地址')" class="flex-1 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">複製地址</button>
+                      ${c.mapId ? `<button type="button" onclick="focusMipanMap('${c.mapId}')" class="px-3 py-1.5 rounded-lg bg-purple-50 text-purple-700 text-xs font-semibold">地圖定位</button>` : ''}
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-900">二、老城區與市區精選美食清單（17 家）</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              ${mipanData.foods.map(f => {
+                const safeAddr = f.addr.replace(/'/g, "\\'");
+                return `
+                  <div class="bg-white rounded-xl border border-slate-200 p-3.5 shadow-sm flex flex-col justify-between gap-2">
+                    <div class="space-y-1">
+                      <div class="font-bold text-slate-900 text-sm">${escHtml(f.name)}</div>
+                      <div class="text-xs font-semibold text-emerald-700">${escHtml(f.dish)}</div>
+                      <div class="text-xs text-slate-600">${escHtml(f.addr)}</div>
+                      <div class="text-xs text-slate-500">${escHtml(f.price)} · ${escHtml(f.when)}</div>
+                    </div>
+                    <div class="flex gap-1.5 pt-1.5 border-t border-slate-100">
+                      <button type="button" onclick="copyText('${safeAddr}', '已複製地址')" class="flex-1 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">複製地址</button>
+                      ${f.mapId ? `<button type="button" onclick="focusMipanMap('${f.mapId}')" class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-semibold">定位</button>` : ''}
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-900">三、伴手禮速通清單＆帶回台灣紅線</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              ${mipanData.souvenirs.map(s => `
+                <div class="bg-white rounded-xl border border-slate-200 p-3.5 space-y-1">
+                  <div class="font-bold text-slate-900 text-sm">${escHtml(s.item)}</div>
+                  <div class="text-xs text-sky-700 font-semibold">${escHtml(s.shop)}</div>
+                  <div class="text-xs text-slate-600">${escHtml(s.price)}｜${escHtml(s.note)}</div>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="bg-rose-50 border-2 border-rose-300 rounded-2xl p-4 sm:p-5 space-y-2 text-xs sm:text-sm text-rose-950">
+              <div class="font-bold text-rose-800 text-base">⚠️ 帶回台灣絕對紅線（海關重罰警告）</div>
+              <p>• <strong>非洲豬瘟疫區重罰</strong>：攜帶任何豬肉製品入境台灣<strong>初犯罰 NT$200,000、再犯罰 NT$1,000,000</strong>！</p>
+              <p>• <strong>常見違規雷品</strong>：肉鬆、臘腸、牛肉乾、含豬油綠豆糕、Bánh Pía、河粉肉類湯塊、機上未吃完肉餐與 Bánh Mì 25 法國麵包。</p>
+              <p>• <strong>農產與菸酒藥品</strong>：新鮮水果、生堅果、種子禁止攜帶；果乾、烘焙熟腰果、咖啡、茶葉可帶（食品每人 6kg 內、茶葉 1kg 內）。<strong>電子菸、加熱菸一律禁止入境台灣</strong>！非處方藥每種限 12 盒、合計 36 盒；免稅額 NT$35,000。諮詢 0800-761590。</p>
+            </div>
+          </div>
+        `;
+      } else if (currentMipanTab === 'budget') {
+        html += `
+          <div class="space-y-5">
+            <h3 class="text-lg font-bold text-slate-900">一、四兄弟 8 天 7 夜每人預算精算（1 TWD ≈ 820 VND）</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              ${mipanData.budgets.map(b => `
+                <div class="rounded-2xl border p-4 shadow-sm space-y-1 ${b.total ? 'bg-slate-900 text-white border-slate-900 md:col-span-2' : 'bg-white border-slate-200'}">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-bold text-sm ${b.total ? 'text-amber-300' : 'text-slate-900'}">${escHtml(b.cat)}</span>
+                    <span class="font-mono text-xs sm:text-sm font-bold ${b.total ? 'text-emerald-300' : 'text-rose-700'}">${escHtml(b.vnd)}（${escHtml(b.twd)}）</span>
+                  </div>
+                  <p class="text-xs ${b.total ? 'text-slate-300' : 'text-slate-600'} leading-relaxed">${escHtml(b.detail)}</p>
+                </div>
+              `).join('')}
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-900">二、不喝酒點餐與包廂實戰越南語小抄（可直接給店員看）</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              ${mipanData.phrases.map(p => {
+                const safeVi = p.vi.replace(/'/g, "\\'");
+                return `
+                  <div class="bg-white rounded-xl border border-slate-200 p-3.5 shadow-sm flex flex-col justify-between gap-2">
+                    <div class="space-y-1">
+                      <div class="text-xs font-bold text-indigo-700">${escHtml(p.zh)}</div>
+                      <div class="text-sm font-bold text-slate-900 font-mono">${escHtml(p.vi)}</div>
+                      <div class="text-xs text-slate-500">${escHtml(p.use)}</div>
+                    </div>
+                    <button type="button" onclick="copyText('${safeVi}', '已複製越語')" class="self-end px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 text-xs font-semibold">複製越語</button>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <div class="bg-slate-900 text-white rounded-2xl p-4 sm:p-5 space-y-2 text-xs sm:text-sm leading-relaxed">
+              <div class="font-bold text-amber-300 text-base">安全守則・1月天氣・緊急聯絡電話</div>
+              <p>▪ <strong>防雷</strong>：每晚只帶當晚預算與護照影本，正本大鈔鎖保險箱；不接陌生人飲料香菸、<strong>絕不碰笑氣氣球（bóng cười，違法）</strong>；散場一律四兄弟一起叫 GrabCar 7 人座並核對車牌！</p>
+              <p>▪ <strong>鈔票防看錯</strong>：50 萬（深藍綠）與 5 萬（粉紅）在暗處易混，20 萬與 1 萬也要數清零的個數。</p>
+              <p>▪ <strong>天氣裝備</strong>：河內 1 月夜間 10–16°C 常有毛毛雨與空污，必帶防風保暖外套、N95/KF94 口罩、耳塞、長褲包鞋。</p>
+              <p>▪ <strong>緊急專線</strong>：報警 <strong>113</strong>｜救護車 <strong>115</strong>｜駐越南台北代表處急難救助 <strong>+84-913-219-986</strong>｜外交部 <strong>+886-800-085-095</strong>｜24h 外國人急診 Family Medical Practice（298I Kim Mã）：<strong>+84 944 431 919</strong>。</p>
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-900">三、四兄弟行前總 Checklist（可點擊打勾並自動記錄）</h3>
+            <div class="space-y-2.5">
+              ${mipanData.checklist.map(c => `
+                <label class="flex items-start gap-3 bg-white rounded-xl border border-slate-200 p-3.5 shadow-sm cursor-pointer hover:bg-slate-50 transition">
+                  <input type="checkbox" data-chk-id="${c.id}" class="mipan-chk mt-1 w-4 h-4 rounded accent-rose-600 shrink-0" />
+                  <div class="space-y-0.5">
+                    <div class="text-xs font-bold text-rose-700">${escHtml(c.when)}</div>
+                    <div class="text-xs sm:text-sm text-slate-700 leading-relaxed">${escHtml(c.task)}</div>
+                  </div>
+                </label>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      root.innerHTML = html;
+
+      root.querySelectorAll('.mipan-chk').forEach(chk => {
+        const id = chk.getAttribute('data-chk-id');
+        try {
+          chk.checked = localStorage.getItem('mipan_' + id) === '1';
+        } catch (e) {}
+        chk.addEventListener('change', () => {
+          try {
+            localStorage.setItem('mipan_' + id, chk.checked ? '1' : '0');
+          } catch (e) {}
+        });
+      });
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function switchMainPage(page) {
+      const ktvPage = document.getElementById('page-ktv');
+      const mipanPage = document.getElementById('page-mipan');
+      const ktvBtn = document.getElementById('tab-ktv-btn');
+      const mipanBtn = document.getElementById('tab-mipan-btn');
+      const ktvSubnav = document.getElementById('ktv-subnav');
+
+      if (page === 'ktv') {
+        ktvPage.classList.remove('hidden');
+        mipanPage.classList.add('hidden');
+        ktvBtn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-sm transition';
+        mipanBtn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition';
+        if (ktvSubnav) ktvSubnav.classList.remove('lg:hidden');
+        if (map) setTimeout(() => map.invalidateSize(), 120);
+      } else {
+        ktvPage.classList.add('hidden');
+        mipanPage.classList.remove('hidden');
+        mipanBtn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-rose-600 text-white shadow-sm transition';
+        ktvBtn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition';
+        if (ktvSubnav) ktvSubnav.classList.add('lg:hidden');
+        initMipanMap();
+        renderMipanSection();
+        if (mipanMap) setTimeout(() => mipanMap.invalidateSize(), 150);
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
     let map;
     const markers = {};
 
@@ -1418,6 +1947,43 @@
         document.getElementById('type-filter').value = 'all';
         document.getElementById('tiktok-filter').value = 'all';
         renderDirectory();
+      });
+
+      const tabKtvBtn = document.getElementById('tab-ktv-btn');
+      const tabMipanBtn = document.getElementById('tab-mipan-btn');
+      if (tabKtvBtn) tabKtvBtn.addEventListener('click', () => switchMainPage('ktv'));
+      if (tabMipanBtn) tabMipanBtn.addEventListener('click', () => switchMainPage('mipan'));
+
+      document.querySelectorAll('.mipan-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentMipanTab = btn.getAttribute('data-mipan-tab');
+          document.querySelectorAll('.mipan-tab-btn').forEach(b => {
+            b.className = 'mipan-tab-btn px-3 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 transition text-center';
+          });
+          btn.className = 'mipan-tab-btn px-3 py-2.5 rounded-xl bg-rose-600 text-white transition text-center';
+          renderMipanSection();
+        });
+      });
+
+      document.querySelectorAll('.mzoom-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-mzoom');
+          const preset = mipanZoomPresets[key];
+          if (preset && mipanMap) mipanMap.setView(preset.center, preset.zoom, { animate: true });
+          document.querySelectorAll('.mzoom-btn').forEach(b => {
+            b.className = 'mzoom-btn px-2.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition';
+          });
+          btn.className = 'mzoom-btn px-2.5 py-1.5 rounded-lg bg-rose-600 text-white transition';
+        });
+      });
+
+      document.querySelectorAll('.mcat-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentMipanMapCat = btn.getAttribute('data-mcat');
+          document.querySelectorAll('.mcat-btn').forEach(b => b.classList.remove('ring-2', 'ring-slate-900'));
+          btn.classList.add('ring-2', 'ring-slate-900');
+          renderMipanMapMarkers();
+        });
       });
 
       document.querySelectorAll('.zoom-btn').forEach(btn => {
