@@ -35,7 +35,37 @@
     }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
+<body class="bg-black text-slate-800 antialiased overflow-hidden">
+
+  <!-- Black Screen Password Lock -->
+  <div id="lock-screen" class="fixed inset-0 z-[9999] bg-black text-white flex items-center justify-center p-6">
+    <div class="w-full max-w-sm bg-zinc-950 border border-zinc-800 rounded-2xl p-6 sm:p-7 shadow-2xl space-y-5 text-center">
+      <div class="w-12 h-12 rounded-2xl bg-zinc-900 border border-zinc-800 text-zinc-200 flex items-center justify-center mx-auto">
+        <i data-lucide="lock" class="w-6 h-6"></i>
+      </div>
+      <div class="space-y-1.5">
+        <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-white font-mono">202701hanoi-trip-notes</h1>
+        <p class="text-xs text-zinc-400">請輸入存取密碼以瀏覽完整內容</p>
+      </div>
+      <form id="unlock-form" class="space-y-3 text-left">
+        <div class="relative">
+          <input type="password" id="lock-password-input" autocomplete="off" placeholder="請輸入密碼..."
+            class="w-full px-4 py-3 pr-11 text-sm bg-zinc-900 border border-zinc-700 rounded-xl text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
+          <button type="button" id="toggle-pw-btn" aria-label="顯示或隱藏密碼"
+            class="absolute right-3 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-zinc-200 p-1">
+            <i data-lucide="eye" class="w-4 h-4"></i>
+          </button>
+        </div>
+        <p id="lock-error" class="hidden text-xs text-rose-400 font-medium">密碼錯誤，請再試一次。</p>
+        <button type="submit" id="unlock-btn"
+          class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold transition">
+          解鎖瀏覽
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div id="app-content" class="hidden min-h-screen bg-slate-50">
 
   <!-- Top Navigation -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
@@ -352,6 +382,8 @@
     </section>
 
   </main>
+
+  </div>
 
   <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 bg-slate-900 text-white text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg">
@@ -1313,8 +1345,64 @@
       renderDirectory();
     }
 
+    function verifyPasscode(input) {
+      try {
+        return btoa(unescape(encodeURIComponent(input))) === 'eWhhNlg5ZE9NUGklMzw6T1gzVTk=';
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function unlockApp() {
+      const lockEl = document.getElementById('lock-screen');
+      const appEl = document.getElementById('app-content');
+      if (lockEl) lockEl.classList.add('hidden');
+      if (appEl) appEl.classList.remove('hidden');
+      document.body.classList.remove('bg-black', 'overflow-hidden');
+      document.body.classList.add('bg-slate-50');
+      if (map) {
+        setTimeout(() => map.invalidateSize(), 120);
+      }
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
       initMap();
+
+      let alreadyUnlocked = false;
+      try {
+        alreadyUnlocked = sessionStorage.getItem('hanoi_notes_unlocked') === '1';
+      } catch (e) {}
+
+      if (alreadyUnlocked) {
+        unlockApp();
+      }
+
+      const unlockForm = document.getElementById('unlock-form');
+      const pwInput = document.getElementById('lock-password-input');
+      const lockError = document.getElementById('lock-error');
+      const togglePwBtn = document.getElementById('toggle-pw-btn');
+
+      if (togglePwBtn && pwInput) {
+        togglePwBtn.addEventListener('click', () => {
+          pwInput.type = pwInput.type === 'password' ? 'text' : 'password';
+        });
+      }
+
+      if (unlockForm && pwInput) {
+        unlockForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const val = pwInput.value.trim();
+          if (verifyPasscode(val)) {
+            lockError.classList.add('hidden');
+            try { sessionStorage.setItem('hanoi_notes_unlocked', '1'); } catch (err) {}
+            unlockApp();
+          } else {
+            lockError.classList.remove('hidden');
+            pwInput.focus();
+            pwInput.select();
+          }
+        });
+      }
       renderDirectory();
       if (window.lucide) lucide.createIcons();
 
