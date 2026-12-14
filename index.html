@@ -7,7 +7,10 @@
   <title>河內小旅行</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap');
@@ -32,6 +35,31 @@
       font-size: 11px;
       border: 2px solid #ffffff;
       box-shadow: 0 3px 8px rgba(15, 23, 42, 0.35);
+    }
+    .vnmap-chip {
+      font-size: 11px;
+      padding: 3px 9px;
+      border-radius: 9999px;
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      color: #334155;
+      cursor: pointer;
+      transition: all 0.15s;
+      font-weight: 600;
+    }
+    .vnmap-chip:hover, .vnmap-chip.active {
+      background: #059669;
+      color: #ffffff;
+      border-color: #059669;
+    }
+    .vnmap-popup-img {
+      width: 100%;
+      max-height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      background: #f1f5f9;
+      display: block;
     }
   </style>
 </head>
@@ -78,9 +106,10 @@
           <h1 class="text-base sm:text-lg font-bold text-slate-900 truncate">河內小旅行</h1>
         </div>
       </div>
-      <div class="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl shrink-0">
-        <button type="button" id="tab-ktv-btn" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-sm transition">Hanoi KTV</button>
-        <button type="button" id="tab-mipan-btn" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition">Mipan trip plan</button>
+      <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-xl shrink-0 overflow-x-auto">
+        <button type="button" id="tab-ktv-btn" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-sm transition whitespace-nowrap">Hanoi KTV</button>
+        <button type="button" id="tab-mipan-btn" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition whitespace-nowrap">Mipan trip plan</button>
+        <button type="button" id="tab-vnmap-btn" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition whitespace-nowrap">帳號分佈地圖</button>
       </div>
       <nav id="ktv-subnav" class="hidden lg:flex items-center gap-1 text-sm font-medium">
         <a href="#rules-section" class="px-2.5 py-1.5 rounded-lg text-amber-700 hover:bg-amber-50 transition">防雷規矩</a>
@@ -472,6 +501,67 @@
       <!-- Dynamic Content Root -->
       <div id="mipan-dynamic-root" class="space-y-5"></div>
 
+    </main>
+  </div>
+  <!-- Page 3: 202701 VN HaNoi 帳號分佈與統計地圖 -->
+  <div id="page-vnmap" class="hidden">
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 space-y-4">
+      <!-- Stats Header -->
+      <section class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900">📍 河內（Hà Nội）帳號分佈與統計地圖</h2>
+          <p class="text-xs text-slate-500 mt-1">資料來源：202701 VN HaNoi 資料表（共 56 筆）｜圖資：Esri 街道／衛星／灰底可切換</p>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-center">
+            <div class="text-[11px] text-slate-500">顯示筆數</div>
+            <div id="vnmap-stat-visible" class="text-lg font-bold text-slate-900">56</div>
+          </div>
+          <div class="bg-emerald-50 border border-emerald-200 rounded-xl px-3 py-2 text-center">
+            <div class="text-[11px] text-emerald-700">✅ 白名單</div>
+            <div id="vnmap-stat-whitelist" class="text-lg font-bold text-emerald-700">34</div>
+          </div>
+          <div class="bg-blue-50 border border-blue-200 rounded-xl px-3 py-2 text-center">
+            <div class="text-[11px] text-blue-700">📊 已建檔</div>
+            <div id="vnmap-stat-archived" class="text-lg font-bold text-blue-700">22</div>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-center">
+            <div class="text-[11px] text-slate-500">帳號庫總次數</div>
+            <div id="vnmap-stat-total" class="text-lg font-bold text-slate-900">278</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Split: Map + Sidebar -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col-reverse lg:flex-row lg:h-[680px]">
+        <!-- Sidebar -->
+        <aside class="w-full lg:w-[400px] border-t lg:border-t-0 lg:border-r border-slate-200 flex flex-col min-h-0">
+          <div class="p-3 border-b border-slate-200 bg-slate-50 space-y-2">
+            <input type="text" id="vnmap-search" placeholder="🔍 搜尋名稱、@帳號、電話、街道關鍵字..."
+              class="w-full px-3 py-2 text-xs sm:text-sm bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            <div class="grid grid-cols-2 gap-2">
+              <select id="vnmap-status" class="w-full px-2.5 py-2 text-xs sm:text-sm bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                <option value="ALL">全部狀態 (56)</option>
+                <option value="✅ 白名單">✅ 白名單 (34)</option>
+                <option value="📊 已建檔">📊 已建檔 (22)</option>
+              </select>
+              <select id="vnmap-zone" class="w-full px-2.5 py-2 text-xs sm:text-sm bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                <option value="ALL">全部區域</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="p-3 border-b border-slate-200 bg-white max-h-32 overflow-y-auto">
+            <div class="text-[11px] font-bold text-slate-400 uppercase mb-1.5">區域分佈統計（點擊快速定位）</div>
+            <div id="vnmap-chips" class="flex flex-wrap gap-1.5"></div>
+          </div>
+
+          <div id="vnmap-list" class="flex-1 overflow-y-auto p-3 space-y-2.5 max-h-[520px] lg:max-h-none"></div>
+        </aside>
+
+        <!-- Map Container -->
+        <div id="vnmap-canvas" class="w-full h-[380px] sm:h-[440px] lg:h-full lg:flex-1 z-10"></div>
+      </section>
     </main>
   </div>
   </div>
@@ -1574,29 +1664,275 @@
       if (window.lucide) lucide.createIcons();
     }
 
+    const vnmapRawData = [
+  { row: 2, zone: "Mỹ Đình", area: "河內 - Mỹ Đình", name: "Bối Bối / @boiboi2k7", contact: "TG @boiboi2k7", status: "✅ 白名單", count: 9, driveId: "1U0siUy8j_sBs2QWryLY3ZUGjxCmaU34s", lat: 21.0285, lng: 105.7785 },
+  { row: 3, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Hoài Anh / @hoaianh05z", contact: "TG @hoaianh05z / 電話 0822176147", status: "📊 已建檔", count: 4, driveId: "1aR_Ibz08vVo3_1tihMBZ7AR_ODTbEWeg", lat: 21.0432, lng: 105.7811 },
+  { row: 4, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Trúc Anh / @trucanh2k7", contact: "TG @trucanh2k7", status: "✅ 白名單", count: 6, driveId: "1EbMIbZdS7dtFr9_EYz_Bxs96nr3hkRW0", lat: 21.0238, lng: 105.7766 },
+  { row: 5, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Diệu Linh / @linhdieu2k7", contact: "TG @linhdieu2k7", status: "✅ 白名單", count: 5, driveId: "1A8l-AqL6vqq2TcRrbZ97yYs8m2pmRA1l", lat: 21.0241, lng: 105.7769 },
+  { row: 6, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Bảo linh / @baolinh2k7", contact: "TG @baolinh2k7", status: "✅ 白名單", count: 5, driveId: "1T9IjUAS9TjAPTW0XDah4JmG3j7NzsxUm", lat: 21.0235, lng: 105.7763 },
+  { row: 7, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Phương Linh / @phuonglinh_2k6", contact: "TG @phuonglinh_2k6", status: "✅ 白名單", count: 6, driveId: "1NuLC0bIfVFMkSdJSdRABwoFXGxf8DWmk", lat: 21.0244, lng: 105.7772 },
+  { row: 8, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Hà Tâm / @hatam2k8", contact: "TG @hatam2k8", status: "✅ 白名單", count: 6, driveId: "19Q-vFNbJ0m4c5Qt7BK_qGdMw4pATWheV", lat: 21.0232, lng: 105.7760 },
+  { row: 9, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Kim Nhi / @kimnhi06z", contact: "TG @kimnhi06z / 電話 0348028852", status: "✅ 白名單", count: 6, driveId: "1B-_V_BWSqCa6yMn-e6w5g4ROhtGnzQfs", lat: 21.0435, lng: 105.7814 },
+  { row: 10, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Tuệ nhi / @tuenhi2k8", contact: "TG @tuenhi2k8", status: "✅ 白名單", count: 5, driveId: "1ZhaP6E1qGCGahkuaf0b9hi2y0P80aA8m", lat: 21.0247, lng: 105.7761 },
+  { row: 11, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Meo Meo / @Ameo18", contact: "TG @Ameo18", status: "✅ 白名單", count: 5, driveId: "1o0y51K-szEHEJZzxmLvPigywPiRKJyup", lat: 21.0429, lng: 105.7808 },
+  { row: 12, zone: "Nguyễn Thị Định", area: "河內 - Nguyễn Thị Định", name: "Quỳnh Anh / @Q_Anh08", contact: "TG @Q_Anh08", status: "✅ 白名單", count: 6, driveId: "1EQVL80mBBOuyt0g9hlWN85en6xtGEfkZ", lat: 21.0086, lng: 105.8037 },
+  { row: 13, zone: "Đống Đa (棟多郡)", area: "河內 - Đê La Thành nhỏ", name: "Ngọc Mi | Miền Tây / @ngocmi201", contact: "TG @ngocmi201 / 電話 0383427201", status: "📊 已建檔", count: 4, driveId: "1w5p25oGF9h3gg8SjJbpKzEiNce5uSQZA", lat: 21.0205, lng: 105.8189 },
+  { row: 14, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Linh An / @linhan07zz", contact: "TG @linhan07zz / 電話 0326493623", status: "✅ 白名單", count: 6, driveId: "1yKUY2GgYMQzI9W4TN-cX9J_qFNSIbl7Y", lat: 21.0438, lng: 105.7817 },
+  { row: 15, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Minh Anh / @minhanh_2k8", contact: "TG @minhanh_2k8", status: "✅ 白名單", count: 5, driveId: "1Ubge-U6Lj_FnjdzHvLgUVSKdYVEFHNRv", lat: 21.0230, lng: 105.7774 },
+  { row: 16, zone: "Trung Kính", area: "河內 - 紙橋郡 Trung Kính", name: "Sam Sam / @samsam2k77", contact: "電話 0356304532 / TG @samsam2k77", status: "✅ 白名單", count: 5, driveId: "1Z-jOEOa9uA7gfAc9ZXp_rsje0o0A0taL", lat: 21.0167, lng: 105.7924 },
+  { row: 17, zone: "Đội Cấn (巴亭郡)", area: "河內 - 巴亭郡 Đội Cấn", name: "BACH BANG BANG / @bachbangbang333", contact: "TG @bachbangbang333", status: "✅ 白名單", count: 5, driveId: "1LSsY5x36DjjhEXXCsGiRiUA3fNBH9Ucy", lat: 21.0358, lng: 105.8214 },
+  { row: 18, zone: "其他區域", area: "河內 - 西莫 Vin Tây Mỗ", name: "Ánh Quỳnh Massa A-Z / @AnhquynhmientayU40", contact: "TG @AnhquynhmientayU40", status: "✅ 白名單", count: 6, driveId: "1a5PSA_ZA18BSZNPvnrER3hD40s4TuPtB", lat: 21.0046, lng: 105.7418 },
+  { row: 19, zone: "Đội Cấn (巴亭郡)", area: "河內 - 巴亭郡 Đội Cấn", name: "Bảo Trang / @Baotrang1028", contact: "TG @Baotrang1028", status: "✅ 白名單", count: 6, driveId: "1kkbjfk7b3hh2PwTZMXCC7ICJI4gnuyHT", lat: 21.0361, lng: 105.8218 },
+  { row: 20, zone: "Nguyễn Thị Định", area: "河內 - Nguyễn Thị Định", name: "Thư Anh / @ThuAnhh236", contact: "TG @ThuAnhh236 / 電話 0345004249", status: "✅ 白名單", count: 6, driveId: "1y3JJx4ynYg8lv6SOcTFyUkoxbwvYiY_6", lat: 21.0089, lng: 105.8040 },
+  { row: 21, zone: "其他區域", area: "河內 - Lê Đức Thọ", name: "SuSu / @besu004", contact: "TG @besu004", status: "📊 已建檔", count: 4, driveId: "1sRy4C5IFmGLxL3zcc1sMecFtY03kkwa1", lat: 21.0268, lng: 105.7686 },
+  { row: 22, zone: "Trần Duy Hưng", area: "河內 - Trần Duy Hưng", name: "Trâm Anh / @tramanh26789", contact: "TG @tramanh26789", status: "✅ 白名單", count: 5, driveId: "182_JBO3ZWHXEAUsw02nMPAy8jYOCII0u", lat: 21.0094, lng: 105.7995 },
+  { row: 23, zone: "Trần Duy Hưng", area: "河內 - Trần Duy Hưng", name: "Sam Sam / @samsam26789", contact: "TG @samsam26789", status: "📊 已建檔", count: 4, driveId: "1Hw-H8gaiOSI5KRJ_7pEhtZkhSRWSFxMV", lat: 21.0097, lng: 105.7998 },
+  { row: 24, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Thanh An / @Thanhan1505", contact: "TG @Thanhan1505 / 電話 0859750586", status: "📊 已建檔", count: 4, driveId: "1FtAfPiCqSINuK3kOP7dhQo_z2caQR-ve", lat: 21.0426, lng: 105.7815 },
+  { row: 25, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Diệu linh / @dieulinhdkt", contact: "TG @dieulinhdkt", status: "✅ 白名單", count: 6, driveId: "1LuY03yBRWvJjek_c80UQ722NPiS6_408", lat: 21.0441, lng: 105.7809 },
+  { row: 26, zone: "Xuân Thủy", area: "河內 - Xuân Thuỷ", name: "Ca Cao / @CaCao2k2", contact: "TG @CaCao2k2", status: "✅ 白名單", count: 6, driveId: "1yGmrj28cAN4mdWB2nYdgcC_4Uo6uTf0F", lat: 21.0368, lng: 105.7852 },
+  { row: 27, zone: "Xuân Thủy", area: "河內 - 紙橋郡 Xuân Thuỷ", name: "Yến Vy / @yenvyloveyou", contact: "TG @yenvyloveyou", status: "✅ 白名單", count: 6, driveId: "1V41CNROorNKXgIfohSBOr5RIjDd2wuw4", lat: 21.0371, lng: 105.7855 },
+  { row: 28, zone: "其他區域", area: "河內 - Khương Đình", name: "Bơ / @empevuto", contact: "TG @empevuto", status: "✅ 白名單", count: 6, driveId: "1gTXcJgwn7UXDtv2UF5rsKEdgbQtiSA9o", lat: 20.9927, lng: 105.8115 },
+  { row: 29, zone: "Nguyễn Thị Định", area: "河內 - Nguyễn Thị Định", name: "Helen / @Helen2k4", contact: "TG @Helen2k4", status: "📊 已建檔", count: 4, driveId: "1gUe3rir7czWaWiFUG5lQ601Ceo1X2MUv", lat: 21.0083, lng: 105.8034 },
+  { row: 30, zone: "Nguyễn Thị Định", area: "河內 - 紙橋郡 Nguyễn Thị Định", name: "Ngọc Ngọc", contact: "TG @NgocngocNTD / 電話 0775121633", status: "📊 已建檔", count: 1, driveId: "19aWsTAZyE1YScOX0mMi-lgSMl3sXR_kA", lat: 21.0091, lng: 105.8032 },
+  { row: 31, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Nini / @NiNi130220", contact: "TG @NiNi130220", status: "✅ 白名單", count: 6, driveId: "1ycFluAs-s4RgLhkXube5xrsHK3S9QNEg", lat: 21.0434, lng: 105.7805 },
+  { row: 32, zone: "Doãn Kế Thiện", area: "河內 - 紙橋郡 Doãn Kế Thiện", name: "Bối Bối 2k7 / @boiboi2k7", contact: "TG @boiboi2k7", status: "✅ 白名單", count: 9, driveId: "1T2xwjF1JO4YdIJhlPDIDsGC7NI5tHehX", lat: 21.0428, lng: 105.7820 },
+  { row: 33, zone: "Trần Thái Tông", area: "河內 - 紙橋郡 Trần Thái Tông", name: "Vy Vy / @Vy_vy202", contact: "TG @Vy_vy202", status: "✅ 白名單", count: 5, driveId: "1CbA3MYaJ_c3ZzHR4L6YkaUvwq45IvLE7", lat: 21.0315, lng: 105.7885 },
+  { row: 34, zone: "Doãn Kế Thiện", area: "河內 - 紙橋郡 Doãn Kế Thiện", name: "Mi Mi 2k5 / @MiMi2k5", contact: "TG @MiMi2k5", status: "✅ 白名單", count: 6, driveId: "1AqaZI5Gp0S8TZ45HdaKkKepbSaUGvEZ5", lat: 21.0437, lng: 105.7822 },
+  { row: 35, zone: "Doãn Kế Thiện", area: "河內 - 紙橋郡 Doãn Kế Thiện", name: "Khánh Linh 2k5 / @kh_linh205", contact: "TG @kh_linh205", status: "✅ 白名單", count: 6, driveId: "1J6-XiTl9k5L5tdc_rtNKtVRMqoEWY5PJ", lat: 21.0440, lng: 105.7813 },
+  { row: 36, zone: "Trung Kính", area: "河內 - 紙橋郡 Trung Kính", name: "Linh Anh 2k7 / @linhanh_206", contact: "TG @linhanh_206", status: "✅ 白名單", count: 6, driveId: "1r2R1H-Knat1M2bsjAcTdsMjT_Iv7Q8p5", lat: 21.0170, lng: 105.7927 },
+  { row: 37, zone: "Đình Thôn", area: "河內 - 南慈廉郡 Đình Thôn", name: "Thuỳ Anh 2k6 / @Thuyanh1566", contact: "TG @Thuyanh1566 / 電話 0853750586", status: "📊 已建檔", count: 4, driveId: "1PjFnvxCN0aYHUR69PkhO3MwKxjsOIp6e", lat: 21.0236, lng: 105.7776 },
+  { row: 38, zone: "Đội Cấn (巴亭郡)", area: "河內 - 巴亭郡 Đội Cấn", name: "Maymy / @maymy1202k", contact: "TG @maymy1202k / 電話 +84394425805", status: "📊 已建檔", count: 4, driveId: "10pyntJxgm172evOIma1Z_kQmUvdWop2o", lat: 21.0355, lng: 105.8210 },
+  { row: 39, zone: "其他區域", area: "河內 - 黃梅郡 Tân Mai, Hoàng Mai", name: "Như Quỳnh / @Nhu_quynh_2k4", contact: "TG @Nhu_quynh_2k4 / 電話 0936920542", status: "✅ 白名單", count: 6, driveId: "1DF2V3lVeehyJ4XJoNhulwzfCRve9Ecqk", lat: 20.9854, lng: 105.8477 },
+  { row: 40, zone: "Xuân Thủy", area: "河內 - 春水街 Xuân Thủy", name: "Lan Anh DKT / @Lananh0583713897", contact: "TG @Lananh0583713897", status: "✅ 白名單", count: 5, driveId: "1JKPdfCbNvh5MD9mR8nfC0nqt0r6omWTJ", lat: 21.0365, lng: 105.7849 },
+  { row: 41, zone: "Doãn Kế Thiện", area: "河內 - 段計善街 Doãn Kế Thiện", name: "Trang Xinh / @trangxinh1123", contact: "TG @trangxinh1123 / 電話 0338939737", status: "📊 已建檔", count: 4, driveId: "1i8kWKy7w9Sx-n3lb5BMZKIUT2Sif9f5X", lat: 21.0424, lng: 105.7810 },
+  { row: 42, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 Âu Cơ, Tây Hồ（近西湖花谷）", name: "@My11180", contact: "TG @My11180", status: "📊 已建檔", count: 4, driveId: "1-aBjJCBAGT9CEA0nyEVjw1NTKumV3EZ3", lat: 21.0748, lng: 105.8194 },
+  { row: 43, zone: "Trần Thái Tông", area: "河內 - 陳泰宗街44巷27號", name: "E Thuý Anh", contact: "TG: @baqyem / 電話 0379237194", status: "📊 已建檔", count: 1, driveId: "1PqfF8_H73WeW1F5SKDdkPOn6SwGyZjo8", lat: 21.0322, lng: 105.7891 },
+  { row: 44, zone: "Trung Kính", area: "河內 - 中敬街 Trung Kính", name: "Gia Linh / @linkxinhcute", contact: "TG @linkxinhcute / 電話 0869264523", status: "📊 已建檔", count: 4, driveId: "1WPAbhAugYRHvjtvEH9-W23MQkPZSJjGZ", lat: 21.0164, lng: 105.7921 },
+  { row: 45, zone: "其他區域", area: "河內 - 紙橋郡 Hoàng Quốc Việt", name: "Nhi HQV 9999 / @Nhidam999", contact: "電話 0869080326 / TG @Nhidam999", status: "📊 已建檔", count: 4, driveId: "1aS1D8de5e093WCzE2zgm4JPu4IUsUCoE", lat: 21.0468, lng: 105.7929 },
+  { row: 46, zone: "Doãn Kế Thiện", area: "河內 - 紙橋郡 Doãn Kế Thiện", name: "An Nhiên 2k8 / @annhien2k08", contact: "TG @annhien2k08", status: "✅ 白名單", count: 6, driveId: "1RxNyMWEkSjWMkyGNjyCFXFJWK41ILY9F", lat: 21.0443, lng: 105.7819 },
+  { row: 47, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 850 Đường Láng", name: "Diễm Thanh / @diemthanhh", contact: "TG @diemthanhh", status: "✅ 白名單", count: 5, driveId: "1_94myodhc8vqQMSr5zh0dowsQCwLUSfM", lat: 21.0202, lng: 105.8024 },
+  { row: 48, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 Xuân La", name: "Mẫn Nhi 2k4", contact: "TG @Mannhimurru / 電話 0924037812", status: "📊 已建檔", count: 1, driveId: "1JZu3rc7zMhdXLJ_bbF6OeU4giRcUem1q", lat: 21.0668, lng: 105.8069 },
+  { row: 49, zone: "其他區域", area: "河內 - 二徵夫人郡 Bạch Mai", name: "Quynh Chi / @Quynhchi2003ND", contact: "TG @Quynhchi2003ND / Zalo 0898280747", status: "📊 已建檔", count: 4, driveId: "1M44NX4PpNyCPhmjQO0kZsFp0EwkyEirM", lat: 21.0022, lng: 105.8511 },
+  { row: 50, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 Lạc Long Quân", name: "Linhcông chúa / @linhcongchua123", contact: "TG @linhcongchua123 / Zalo 0799584585", status: "📊 已建檔", count: 4, driveId: "1J9Bvs_AXqRurd9DbOkFJ1Nvs6B_sAH1F", lat: 21.0617, lng: 105.8111 },
+  { row: 51, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 An Dương Vương", name: "Thiên Di / @ThienDi95", contact: "TG @ThienDi95 / 電話 0384770842", status: "📊 已建檔", count: 4, driveId: "1trAtPV-hSStsdL1v2ZCbbu0yuHFj-JFV", lat: 21.0844, lng: 105.8056 },
+  { row: 52, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 Xã Đàn", name: "vân nguyễn / @Vanvan_999", contact: "TG @Vanvan_999", status: "✅ 白名單", count: 6, driveId: "1blSHpVw0lkKnvIWIcQ5rM05wvldWrkJ_", lat: 21.0135, lng: 105.8325 },
+  { row: 53, zone: "Mỹ Đình", area: "河內 - 南慈廉郡 Nguyễn Hoàng - Mỹ Đình", name: "Thanh Y / @Thanh_Y447", contact: "TG @Thanh_Y447 / Zalo 0326315447", status: "📊 已建檔", count: 4, driveId: "1MDrc9DuHlo2lKtkjX5grK1V87zY7b0x7", lat: 21.0325, lng: 105.7725 },
+  { row: 54, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 Xã Đàn", name: "Linh Châu 2k1 / @linhchau2001", contact: "TG @linhchau2001", status: "✅ 白名單", count: 6, driveId: "1tAYDha2rQm58aGDbOyfPv4rzN_yY-qir", lat: 21.0138, lng: 105.8328 },
+  { row: 55, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 Chùa Láng", name: "Phương Thỏ / @phuongtho2k2", contact: "TG @phuongtho2k2 / Zalo 0777721297", status: "📊 已建檔", count: 4, driveId: "1dksDo1t0APQnZAsUjREb_4pOsGvhWiAC", lat: 21.0232, lng: 105.8038 },
+  { row: 56, zone: "其他區域", area: "河內 - 青春郡 Thượng Đình", name: "Bé mít 2k2 / @bemit2k2", contact: "TG @bemit2k2", status: "📊 已建檔", count: 4, driveId: "1FYjBCoVy6fO_OaPqbnKZM-_F5H9jL94W", lat: 20.9968, lng: 105.8152 },
+  { row: 57, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 ngõ 376 Thuỵ Khuê", name: "Lê Vy 2k / @levy202", contact: "電話 0342414364 / TG @levy202", status: "📊 已建檔", count: 4, driveId: "1xvygei-lDcZdKTWFjmm0aA4q2Frz1Fom", lat: 21.0445, lng: 105.8142 }
+];
+    let vnmapMap = null;
+    let vnmapCluster = null;
+    let vnmapInitialized = false;
+
+    function vnmapThumbUrl(id) { return `https://drive.google.com/thumbnail?id=${id}&sz=w400`; }
+    function vnmapDriveUrl(id) { return `https://drive.google.com/file/d/${id}/view?usp=drivesdk`; }
+
+    function initVnmap() {
+      if (vnmapInitialized) return;
+      const el = document.getElementById('vnmap-canvas');
+      if (!el) return;
+      vnmapInitialized = true;
+
+      const esriStreet = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+        attribution: 'Tiles &copy; Esri', maxZoom: 19
+      });
+      const esriSat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+        attribution: 'Tiles &copy; Esri', maxZoom: 19
+      });
+      const esriGray = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+        attribution: 'Tiles &copy; Esri', maxZoom: 16
+      });
+
+      vnmapMap = L.map('vnmap-canvas', {
+        center: [21.0285, 105.8048],
+        zoom: 13,
+        layers: [esriStreet]
+      });
+
+      L.control.layers({
+        'Esri 街道地圖': esriStreet,
+        'Esri 衛星影像': esriSat,
+        'Esri 簡約灰底': esriGray
+      }).addTo(vnmapMap);
+
+      vnmapCluster = L.markerClusterGroup({ maxClusterRadius: 35, spiderfyOnMaxZoom: true });
+      vnmapMap.addLayer(vnmapCluster);
+
+      // Build zones & chips
+      const zoneCounts = {};
+      vnmapRawData.forEach(d => { zoneCounts[d.zone] = (zoneCounts[d.zone] || 0) + 1; });
+      const sortedZones = Object.entries(zoneCounts).sort((a, b) => b[1] - a[1]);
+
+      const zoneSelect = document.getElementById('vnmap-zone');
+      const chipsEl = document.getElementById('vnmap-chips');
+      chipsEl.innerHTML = '';
+
+      const allChip = document.createElement('button');
+      allChip.type = 'button';
+      allChip.className = 'vnmap-chip active';
+      allChip.textContent = `全部 (${vnmapRawData.length})`;
+      allChip.addEventListener('click', () => selectVnmapZone('ALL'));
+      chipsEl.appendChild(allChip);
+
+      sortedZones.forEach(([zone, cnt]) => {
+        const opt = document.createElement('option');
+        opt.value = zone;
+        opt.textContent = `${zone} (${cnt})`;
+        zoneSelect.appendChild(opt);
+
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'vnmap-chip';
+        chip.dataset.zone = zone;
+        chip.textContent = `${zone} (${cnt})`;
+        chip.addEventListener('click', () => selectVnmapZone(zone));
+        chipsEl.appendChild(chip);
+      });
+
+      document.getElementById('vnmap-search').addEventListener('input', renderVnmap);
+      document.getElementById('vnmap-status').addEventListener('change', renderVnmap);
+      zoneSelect.addEventListener('change', (e) => selectVnmapZone(e.target.value));
+
+      renderVnmap();
+    }
+
+    function selectVnmapZone(zone) {
+      const zoneSelect = document.getElementById('vnmap-zone');
+      if (zoneSelect) zoneSelect.value = zone;
+      document.querySelectorAll('#vnmap-chips .vnmap-chip').forEach(c => {
+        c.classList.toggle('active', (c.dataset.zone || 'ALL') === zone);
+      });
+      renderVnmap();
+      if (!vnmapMap) return;
+      if (zone !== 'ALL') {
+        const first = vnmapRawData.find(d => d.zone === zone);
+        if (first) vnmapMap.setView([first.lat, first.lng], 15);
+      } else {
+        vnmapMap.setView([21.0285, 105.8048], 13);
+      }
+    }
+
+    function createVnmapPin(isWhitelist) {
+      const color = isWhitelist ? '#10b981' : '#3b82f6';
+      return L.divIcon({
+        className: '',
+        html: `<div style="width:16px;height:16px;border-radius:50%;background:${color};border:2.5px solid #fff;box-shadow:0 2px 5px rgba(0,0,0,0.4);"></div>`,
+        iconSize: [16, 16],
+        iconAnchor: [8, 8],
+        popupAnchor: [0, -8]
+      });
+    }
+
+    function renderVnmap() {
+      if (!vnmapCluster) return;
+      const query = document.getElementById('vnmap-search').value.trim().toLowerCase();
+      const statusVal = document.getElementById('vnmap-status').value;
+      const zoneVal = document.getElementById('vnmap-zone').value;
+
+      const filtered = vnmapRawData.filter(d => {
+        const matchStatus = statusVal === 'ALL' || d.status === statusVal;
+        const matchZone = zoneVal === 'ALL' || d.zone === zoneVal;
+        const matchQuery = !query ||
+          d.name.toLowerCase().includes(query) ||
+          d.contact.toLowerCase().includes(query) ||
+          d.area.toLowerCase().includes(query);
+        return matchStatus && matchZone && matchQuery;
+      });
+
+      document.getElementById('vnmap-stat-visible').textContent = filtered.length;
+      document.getElementById('vnmap-stat-whitelist').textContent = filtered.filter(d => d.status.includes('白名單')).length;
+      document.getElementById('vnmap-stat-archived').textContent = filtered.filter(d => d.status.includes('已建檔')).length;
+      document.getElementById('vnmap-stat-total').textContent = filtered.reduce((sum, d) => sum + d.count, 0);
+
+      vnmapCluster.clearLayers();
+      const listEl = document.getElementById('vnmap-list');
+      listEl.innerHTML = '';
+
+      filtered.forEach(d => {
+        const isWhite = d.status.includes('白名單');
+        const thumb = vnmapThumbUrl(d.driveId);
+        const orig = vnmapDriveUrl(d.driveId);
+
+        const popupHtml = `
+          <div style="width:230px;font-family:Inter,'Noto Sans TC',sans-serif;">
+            <a href="${orig}" target="_blank" rel="noopener noreferrer" title="點擊查看原圖">
+              <img class="vnmap-popup-img" src="${thumb}" alt="${escHtml(d.name)}" onerror="this.style.display='none'" />
+            </a>
+            <div style="font-size:14px;font-weight:700;color:#0f172a;margin-bottom:4px;">${escHtml(d.name)}</div>
+            <div style="font-size:12px;color:#334155;margin-bottom:2px;"><strong>狀態：</strong>${escHtml(d.status)}（總次數：${d.count}）</div>
+            <div style="font-size:12px;color:#334155;margin-bottom:2px;"><strong>地點：</strong>${escHtml(d.area)}</div>
+            <div style="font-size:12px;color:#334155;margin-bottom:4px;word-break:break-word;"><strong>聯絡：</strong>${escHtml(d.contact)}</div>
+            <a href="${orig}" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:4px;font-size:12px;color:#2563eb;font-weight:600;text-decoration:underline;">🖼️ 開啟 Google Drive 原圖 ↗</a>
+          </div>
+        `;
+
+        const marker = L.marker([d.lat, d.lng], { icon: createVnmapPin(isWhite) }).bindPopup(popupHtml);
+        vnmapCluster.addLayer(marker);
+
+        const card = document.createElement('div');
+        card.className = 'flex gap-2.5 p-2.5 border border-slate-200 rounded-xl bg-white hover:border-emerald-500 hover:shadow-sm cursor-pointer transition';
+        card.innerHTML = `
+          <img class="w-16 h-20 rounded-lg object-cover bg-slate-100 shrink-0" src="${thumb}" alt="${escHtml(d.name)}" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2264%22 height=%2280%22><rect width=%2264%22 height=%2280%22 fill=%22%23e2e8f0%22/><text x=%2250%%22 y=%2250%%22 font-size=%2210%22 text-anchor=%22middle%22 fill=%22%2364748b%22 dy=%22.3em%22>無縮圖</text></svg>'" />
+          <div class="flex-1 min-w-0 flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-1.5">
+                <div class="text-xs sm:text-sm font-bold text-slate-900 truncate" title="${escHtml(d.name)}">${escHtml(d.name)}</div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] font-bold shrink-0 ${isWhite ? 'bg-emerald-50 text-emerald-700' : 'bg-blue-50 text-blue-700'}">${escHtml(d.status)}</span>
+              </div>
+              <div class="text-[11px] text-slate-500 mt-1 leading-snug break-words">📍 ${escHtml(d.area)}<br/>📞 ${escHtml(d.contact)}</div>
+            </div>
+            <div class="flex items-center justify-between mt-1.5 text-[11px] text-slate-500">
+              <span>第 ${d.row} 列｜次數：<strong class="text-slate-800">${d.count}</strong></span>
+              <a href="${orig}" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-semibold hover:underline" onclick="event.stopPropagation()">查看原圖 ↗</a>
+            </div>
+          </div>
+        `;
+        card.addEventListener('click', () => {
+          document.getElementById('vnmap-canvas').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          vnmapCluster.zoomToShowLayer(marker, () => {
+            marker.openPopup();
+          });
+        });
+        listEl.appendChild(card);
+      });
+    }
+
     function switchMainPage(page) {
       const ktvPage = document.getElementById('page-ktv');
       const mipanPage = document.getElementById('page-mipan');
+      const vnmapPage = document.getElementById('page-vnmap');
       const ktvBtn = document.getElementById('tab-ktv-btn');
       const mipanBtn = document.getElementById('tab-mipan-btn');
+      const vnmapBtn = document.getElementById('tab-vnmap-btn');
       const ktvSubnav = document.getElementById('ktv-subnav');
+
+      const inactiveCls = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition whitespace-nowrap';
+      ktvPage.classList.add('hidden');
+      mipanPage.classList.add('hidden');
+      vnmapPage.classList.add('hidden');
+      ktvBtn.className = inactiveCls;
+      mipanBtn.className = inactiveCls;
+      vnmapBtn.className = inactiveCls;
+      if (ktvSubnav) ktvSubnav.classList.add('lg:hidden');
 
       if (page === 'ktv') {
         ktvPage.classList.remove('hidden');
-        mipanPage.classList.add('hidden');
-        ktvBtn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-sm transition';
-        mipanBtn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition';
+        ktvBtn.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-sm transition whitespace-nowrap';
         if (ktvSubnav) ktvSubnav.classList.remove('lg:hidden');
         if (map) setTimeout(() => map.invalidateSize(), 120);
-      } else {
-        ktvPage.classList.add('hidden');
+      } else if (page === 'mipan') {
         mipanPage.classList.remove('hidden');
-        mipanBtn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-rose-600 text-white shadow-sm transition';
-        ktvBtn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition';
-        if (ktvSubnav) ktvSubnav.classList.add('lg:hidden');
+        mipanBtn.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-rose-600 text-white shadow-sm transition whitespace-nowrap';
         initMipanMap();
         renderMipanSection();
         if (mipanMap) setTimeout(() => mipanMap.invalidateSize(), 150);
+      } else {
+        vnmapPage.classList.remove('hidden');
+        vnmapBtn.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-emerald-600 text-white shadow-sm transition whitespace-nowrap';
+        initVnmap();
+        if (vnmapMap) setTimeout(() => vnmapMap.invalidateSize(), 150);
       }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -1953,6 +2289,8 @@
       const tabMipanBtn = document.getElementById('tab-mipan-btn');
       if (tabKtvBtn) tabKtvBtn.addEventListener('click', () => switchMainPage('ktv'));
       if (tabMipanBtn) tabMipanBtn.addEventListener('click', () => switchMainPage('mipan'));
+      const tabVnmapBtn = document.getElementById('tab-vnmap-btn');
+      if (tabVnmapBtn) tabVnmapBtn.addEventListener('click', () => switchMainPage('vnmap'));
 
       document.querySelectorAll('.mipan-tab-btn').forEach(btn => {
         btn.addEventListener('click', () => {
