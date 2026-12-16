@@ -510,24 +510,24 @@
       <section class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
         <div>
           <h2 class="text-lg sm:text-xl font-bold text-slate-900">📍 河內（Hà Nội）帳號分佈與統計地圖</h2>
-          <p class="text-xs text-slate-500 mt-1">資料來源：202701 VN HaNoi 資料表（共 56 筆）｜圖資：Esri 街道／衛星／灰底可切換</p>
+          <p class="text-xs text-slate-500 mt-1">資料來源：202701 VN HaNoi 資料表＋2027Hanoi ID（共 71 筆）｜圖資：Esri 街道／衛星／灰底可切換</p>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
           <div class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-center">
             <div class="text-[11px] text-slate-500">顯示筆數</div>
-            <div id="vnmap-stat-visible" class="text-lg font-bold text-slate-900">56</div>
+            <div id="vnmap-stat-visible" class="text-lg font-bold text-slate-900">71</div>
           </div>
           <div class="bg-emerald-50 border border-emerald-200 rounded-xl px-3 py-2 text-center">
             <div class="text-[11px] text-emerald-700">✅ 白名單</div>
-            <div id="vnmap-stat-whitelist" class="text-lg font-bold text-emerald-700">34</div>
+            <div id="vnmap-stat-whitelist" class="text-lg font-bold text-emerald-700">55</div>
           </div>
           <div class="bg-blue-50 border border-blue-200 rounded-xl px-3 py-2 text-center">
             <div class="text-[11px] text-blue-700">📊 已建檔</div>
-            <div id="vnmap-stat-archived" class="text-lg font-bold text-blue-700">22</div>
+            <div id="vnmap-stat-archived" class="text-lg font-bold text-blue-700">16</div>
           </div>
           <div class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-center">
             <div class="text-[11px] text-slate-500">帳號庫總次數</div>
-            <div id="vnmap-stat-total" class="text-lg font-bold text-slate-900">278</div>
+            <div id="vnmap-stat-total" class="text-lg font-bold text-slate-900">438</div>
           </div>
         </div>
       </section>
@@ -541,9 +541,9 @@
               class="w-full px-3 py-2 text-xs sm:text-sm bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500" />
             <div class="grid grid-cols-2 gap-2">
               <select id="vnmap-status" class="w-full px-2.5 py-2 text-xs sm:text-sm bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500">
-                <option value="ALL">全部狀態 (56)</option>
-                <option value="✅ 白名單">✅ 白名單 (34)</option>
-                <option value="📊 已建檔">📊 已建檔 (22)</option>
+                <option value="ALL">全部狀態 (71)</option>
+                <option value="✅ 白名單">✅ 白名單 (55)</option>
+                <option value="📊 已建檔">📊 已建檔 (16)</option>
               </select>
               <select id="vnmap-zone" class="w-full px-2.5 py-2 text-xs sm:text-sm bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500">
                 <option value="ALL">全部區域</option>
@@ -1671,56 +1671,71 @@
   { row: 5, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Diệu Linh / @linhdieu2k7", contact: "TG @linhdieu2k7", status: "✅ 白名單", count: 5, driveId: "1A8l-AqL6vqq2TcRrbZ97yYs8m2pmRA1l", lat: 21.0241, lng: 105.7769 },
   { row: 6, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Bảo linh / @baolinh2k7", contact: "TG @baolinh2k7", status: "✅ 白名單", count: 5, driveId: "1T9IjUAS9TjAPTW0XDah4JmG3j7NzsxUm", lat: 21.0235, lng: 105.7763 },
   { row: 7, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Phương Linh / @phuonglinh_2k6", contact: "TG @phuonglinh_2k6", status: "✅ 白名單", count: 6, driveId: "1NuLC0bIfVFMkSdJSdRABwoFXGxf8DWmk", lat: 21.0244, lng: 105.7772 },
-  { row: 8, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Hà Tâm / @hatam2k8", contact: "TG @hatam2k8", status: "✅ 白名單", count: 6, driveId: "19Q-vFNbJ0m4c5Qt7BK_qGdMw4pATWheV", lat: 21.0232, lng: 105.7760 },
+  { row: 8, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Hà Tâm / @hatam2k8", contact: "TG @hatam2k8", status: "✅ 白名單", count: 6, driveId: "19Q-vFNbJ0m4c5Qt7BK_qGdMw4pATWheV", lat: 21.0232, lng: 105.776 },
   { row: 9, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Kim Nhi / @kimnhi06z", contact: "TG @kimnhi06z / 電話 0348028852", status: "✅ 白名單", count: 6, driveId: "1B-_V_BWSqCa6yMn-e6w5g4ROhtGnzQfs", lat: 21.0435, lng: 105.7814 },
   { row: 10, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Tuệ nhi / @tuenhi2k8", contact: "TG @tuenhi2k8", status: "✅ 白名單", count: 5, driveId: "1ZhaP6E1qGCGahkuaf0b9hi2y0P80aA8m", lat: 21.0247, lng: 105.7761 },
   { row: 11, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Meo Meo / @Ameo18", contact: "TG @Ameo18", status: "✅ 白名單", count: 5, driveId: "1o0y51K-szEHEJZzxmLvPigywPiRKJyup", lat: 21.0429, lng: 105.7808 },
   { row: 12, zone: "Nguyễn Thị Định", area: "河內 - Nguyễn Thị Định", name: "Quỳnh Anh / @Q_Anh08", contact: "TG @Q_Anh08", status: "✅ 白名單", count: 6, driveId: "1EQVL80mBBOuyt0g9hlWN85en6xtGEfkZ", lat: 21.0086, lng: 105.8037 },
   { row: 13, zone: "Đống Đa (棟多郡)", area: "河內 - Đê La Thành nhỏ", name: "Ngọc Mi | Miền Tây / @ngocmi201", contact: "TG @ngocmi201 / 電話 0383427201", status: "📊 已建檔", count: 4, driveId: "1w5p25oGF9h3gg8SjJbpKzEiNce5uSQZA", lat: 21.0205, lng: 105.8189 },
   { row: 14, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Linh An / @linhan07zz", contact: "TG @linhan07zz / 電話 0326493623", status: "✅ 白名單", count: 6, driveId: "1yKUY2GgYMQzI9W4TN-cX9J_qFNSIbl7Y", lat: 21.0438, lng: 105.7817 },
-  { row: 15, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Minh Anh / @minhanh_2k8", contact: "TG @minhanh_2k8", status: "✅ 白名單", count: 5, driveId: "1Ubge-U6Lj_FnjdzHvLgUVSKdYVEFHNRv", lat: 21.0230, lng: 105.7774 },
+  { row: 15, zone: "Đình Thôn", area: "河內 - Đình Thôn", name: "Minh Anh / @minhanh_2k8", contact: "TG @minhanh_2k8", status: "✅ 白名單", count: 5, driveId: "1Ubge-U6Lj_FnjdzHvLgUVSKdYVEFHNRv", lat: 21.023, lng: 105.7774 },
   { row: 16, zone: "Trung Kính", area: "河內 - 紙橋郡 Trung Kính", name: "Sam Sam / @samsam2k77", contact: "電話 0356304532 / TG @samsam2k77", status: "✅ 白名單", count: 5, driveId: "1Z-jOEOa9uA7gfAc9ZXp_rsje0o0A0taL", lat: 21.0167, lng: 105.7924 },
-  { row: 17, zone: "Đội Cấn (巴亭郡)", area: "河內 - 巴亭郡 Đội Cấn", name: "BACH BANG BANG / @bachbangbang333", contact: "TG @bachbangbang333", status: "✅ 白名單", count: 5, driveId: "1LSsY5x36DjjhEXXCsGiRiUA3fNBH9Ucy", lat: 21.0358, lng: 105.8214 },
+  { row: 17, zone: "Đội Cấn (巴亭郡)", area: "河內 - 巴亭郡 Đội Cấn", name: "BACH BANG BANG / @bachbangbang333", contact: "TG @bachbangbang333", status: "✅ 白名單", count: 8, driveId: "1LSsY5x36DjjhEXXCsGiRiUA3fNBH9Ucy", lat: 21.0358, lng: 105.8214 },
   { row: 18, zone: "其他區域", area: "河內 - 西莫 Vin Tây Mỗ", name: "Ánh Quỳnh Massa A-Z / @AnhquynhmientayU40", contact: "TG @AnhquynhmientayU40", status: "✅ 白名單", count: 6, driveId: "1a5PSA_ZA18BSZNPvnrER3hD40s4TuPtB", lat: 21.0046, lng: 105.7418 },
   { row: 19, zone: "Đội Cấn (巴亭郡)", area: "河內 - 巴亭郡 Đội Cấn", name: "Bảo Trang / @Baotrang1028", contact: "TG @Baotrang1028", status: "✅ 白名單", count: 6, driveId: "1kkbjfk7b3hh2PwTZMXCC7ICJI4gnuyHT", lat: 21.0361, lng: 105.8218 },
-  { row: 20, zone: "Nguyễn Thị Định", area: "河內 - Nguyễn Thị Định", name: "Thư Anh / @ThuAnhh236", contact: "TG @ThuAnhh236 / 電話 0345004249", status: "✅ 白名單", count: 6, driveId: "1y3JJx4ynYg8lv6SOcTFyUkoxbwvYiY_6", lat: 21.0089, lng: 105.8040 },
+  { row: 20, zone: "Nguyễn Thị Định", area: "河內 - Nguyễn Thị Định", name: "Thư Anh / @ThuAnhh236", contact: "TG @ThuAnhh236 / 電話 0345004249", status: "✅ 白名單", count: 6, driveId: "1y3JJx4ynYg8lv6SOcTFyUkoxbwvYiY_6", lat: 21.0089, lng: 105.804 },
   { row: 21, zone: "其他區域", area: "河內 - Lê Đức Thọ", name: "SuSu / @besu004", contact: "TG @besu004", status: "📊 已建檔", count: 4, driveId: "1sRy4C5IFmGLxL3zcc1sMecFtY03kkwa1", lat: 21.0268, lng: 105.7686 },
   { row: 22, zone: "Trần Duy Hưng", area: "河內 - Trần Duy Hưng", name: "Trâm Anh / @tramanh26789", contact: "TG @tramanh26789", status: "✅ 白名單", count: 5, driveId: "182_JBO3ZWHXEAUsw02nMPAy8jYOCII0u", lat: 21.0094, lng: 105.7995 },
   { row: 23, zone: "Trần Duy Hưng", area: "河內 - Trần Duy Hưng", name: "Sam Sam / @samsam26789", contact: "TG @samsam26789", status: "📊 已建檔", count: 4, driveId: "1Hw-H8gaiOSI5KRJ_7pEhtZkhSRWSFxMV", lat: 21.0097, lng: 105.7998 },
   { row: 24, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Thanh An / @Thanhan1505", contact: "TG @Thanhan1505 / 電話 0859750586", status: "📊 已建檔", count: 4, driveId: "1FtAfPiCqSINuK3kOP7dhQo_z2caQR-ve", lat: 21.0426, lng: 105.7815 },
-  { row: 25, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Diệu linh / @dieulinhdkt", contact: "TG @dieulinhdkt", status: "✅ 白名單", count: 6, driveId: "1LuY03yBRWvJjek_c80UQ722NPiS6_408", lat: 21.0441, lng: 105.7809 },
+  { row: 25, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Diệu linh / @dieulinhdkt", contact: "TG @dieulinhdkt", status: "✅ 白名單", count: 7, driveId: "1LuY03yBRWvJjek_c80UQ722NPiS6_408", lat: 21.0441, lng: 105.7809 },
   { row: 26, zone: "Xuân Thủy", area: "河內 - Xuân Thuỷ", name: "Ca Cao / @CaCao2k2", contact: "TG @CaCao2k2", status: "✅ 白名單", count: 6, driveId: "1yGmrj28cAN4mdWB2nYdgcC_4Uo6uTf0F", lat: 21.0368, lng: 105.7852 },
   { row: 27, zone: "Xuân Thủy", area: "河內 - 紙橋郡 Xuân Thuỷ", name: "Yến Vy / @yenvyloveyou", contact: "TG @yenvyloveyou", status: "✅ 白名單", count: 6, driveId: "1V41CNROorNKXgIfohSBOr5RIjDd2wuw4", lat: 21.0371, lng: 105.7855 },
-  { row: 28, zone: "其他區域", area: "河內 - Khương Đình", name: "Bơ / @empevuto", contact: "TG @empevuto", status: "✅ 白名單", count: 6, driveId: "1gTXcJgwn7UXDtv2UF5rsKEdgbQtiSA9o", lat: 20.9927, lng: 105.8115 },
+  { row: 28, zone: "其他區域", area: "河內 - Khương Đình", name: "Bơ / @empevuto", contact: "TG @empevuto", status: "✅ 白名單", count: 11, driveId: "1gTXcJgwn7UXDtv2UF5rsKEdgbQtiSA9o", lat: 20.9927, lng: 105.8115 },
   { row: 29, zone: "Nguyễn Thị Định", area: "河內 - Nguyễn Thị Định", name: "Helen / @Helen2k4", contact: "TG @Helen2k4", status: "📊 已建檔", count: 4, driveId: "1gUe3rir7czWaWiFUG5lQ601Ceo1X2MUv", lat: 21.0083, lng: 105.8034 },
   { row: 30, zone: "Nguyễn Thị Định", area: "河內 - 紙橋郡 Nguyễn Thị Định", name: "Ngọc Ngọc", contact: "TG @NgocngocNTD / 電話 0775121633", status: "📊 已建檔", count: 1, driveId: "19aWsTAZyE1YScOX0mMi-lgSMl3sXR_kA", lat: 21.0091, lng: 105.8032 },
   { row: 31, zone: "Doãn Kế Thiện", area: "河內 - Doãn Kế Thiện", name: "Nini / @NiNi130220", contact: "TG @NiNi130220", status: "✅ 白名單", count: 6, driveId: "1ycFluAs-s4RgLhkXube5xrsHK3S9QNEg", lat: 21.0434, lng: 105.7805 },
-  { row: 32, zone: "Doãn Kế Thiện", area: "河內 - 紙橋郡 Doãn Kế Thiện", name: "Bối Bối 2k7 / @boiboi2k7", contact: "TG @boiboi2k7", status: "✅ 白名單", count: 9, driveId: "1T2xwjF1JO4YdIJhlPDIDsGC7NI5tHehX", lat: 21.0428, lng: 105.7820 },
+  { row: 32, zone: "Doãn Kế Thiện", area: "河內 - 紙橋郡 Doãn Kế Thiện", name: "Bối Bối 2k7 / @boiboi2k7", contact: "TG @boiboi2k7", status: "✅ 白名單", count: 9, driveId: "1T2xwjF1JO4YdIJhlPDIDsGC7NI5tHehX", lat: 21.0428, lng: 105.782 },
   { row: 33, zone: "Trần Thái Tông", area: "河內 - 紙橋郡 Trần Thái Tông", name: "Vy Vy / @Vy_vy202", contact: "TG @Vy_vy202", status: "✅ 白名單", count: 5, driveId: "1CbA3MYaJ_c3ZzHR4L6YkaUvwq45IvLE7", lat: 21.0315, lng: 105.7885 },
   { row: 34, zone: "Doãn Kế Thiện", area: "河內 - 紙橋郡 Doãn Kế Thiện", name: "Mi Mi 2k5 / @MiMi2k5", contact: "TG @MiMi2k5", status: "✅ 白名單", count: 6, driveId: "1AqaZI5Gp0S8TZ45HdaKkKepbSaUGvEZ5", lat: 21.0437, lng: 105.7822 },
-  { row: 35, zone: "Doãn Kế Thiện", area: "河內 - 紙橋郡 Doãn Kế Thiện", name: "Khánh Linh 2k5 / @kh_linh205", contact: "TG @kh_linh205", status: "✅ 白名單", count: 6, driveId: "1J6-XiTl9k5L5tdc_rtNKtVRMqoEWY5PJ", lat: 21.0440, lng: 105.7813 },
-  { row: 36, zone: "Trung Kính", area: "河內 - 紙橋郡 Trung Kính", name: "Linh Anh 2k7 / @linhanh_206", contact: "TG @linhanh_206", status: "✅ 白名單", count: 6, driveId: "1r2R1H-Knat1M2bsjAcTdsMjT_Iv7Q8p5", lat: 21.0170, lng: 105.7927 },
-  { row: 37, zone: "Đình Thôn", area: "河內 - 南慈廉郡 Đình Thôn", name: "Thuỳ Anh 2k6 / @Thuyanh1566", contact: "TG @Thuyanh1566 / 電話 0853750586", status: "📊 已建檔", count: 4, driveId: "1PjFnvxCN0aYHUR69PkhO3MwKxjsOIp6e", lat: 21.0236, lng: 105.7776 },
-  { row: 38, zone: "Đội Cấn (巴亭郡)", area: "河內 - 巴亭郡 Đội Cấn", name: "Maymy / @maymy1202k", contact: "TG @maymy1202k / 電話 +84394425805", status: "📊 已建檔", count: 4, driveId: "10pyntJxgm172evOIma1Z_kQmUvdWop2o", lat: 21.0355, lng: 105.8210 },
-  { row: 39, zone: "其他區域", area: "河內 - 黃梅郡 Tân Mai, Hoàng Mai", name: "Như Quỳnh / @Nhu_quynh_2k4", contact: "TG @Nhu_quynh_2k4 / 電話 0936920542", status: "✅ 白名單", count: 6, driveId: "1DF2V3lVeehyJ4XJoNhulwzfCRve9Ecqk", lat: 20.9854, lng: 105.8477 },
+  { row: 35, zone: "Doãn Kế Thiện", area: "河內 - 紙橋郡 Doãn Kế Thiện", name: "Khánh Linh 2k5 / @kh_linh205", contact: "TG @kh_linh205", status: "✅ 白名單", count: 6, driveId: "1J6-XiTl9k5L5tdc_rtNKtVRMqoEWY5PJ", lat: 21.044, lng: 105.7813 },
+  { row: 36, zone: "Trung Kính", area: "河內 - 紙橋郡 Trung Kính", name: "Linh Anh 2k7 / @linhanh_206", contact: "TG @linhanh_206", status: "✅ 白名單", count: 6, driveId: "1r2R1H-Knat1M2bsjAcTdsMjT_Iv7Q8p5", lat: 21.017, lng: 105.7927 },
+  { row: 37, zone: "Đình Thôn", area: "河內 - 南慈廉郡 Đình Thôn", name: "Thuỳ Anh 2k6 / @Thuyanh1566", contact: "TG @Thuyanh1566 / 電話 0853750586", status: "✅ 白名單", count: 8, driveId: "1PjFnvxCN0aYHUR69PkhO3MwKxjsOIp6e", lat: 21.0236, lng: 105.7776 },
+  { row: 38, zone: "Đội Cấn (巴亭郡)", area: "河內 - 巴亭郡 Đội Cấn", name: "Maymy / @maymy1202k", contact: "TG @maymy1202k / 電話 +84394425805", status: "✅ 白名單", count: 7, driveId: "10pyntJxgm172evOIma1Z_kQmUvdWop2o", lat: 21.0355, lng: 105.821 },
+  { row: 39, zone: "其他區域", area: "河內 - 黃梅郡 Tân Mai, Hoàng Mai", name: "Như Quỳnh / @Nhu_quynh_2k4", contact: "TG @Nhu_quynh_2k4 / 電話 0936920542", status: "✅ 白名單", count: 8, driveId: "1DF2V3lVeehyJ4XJoNhulwzfCRve9Ecqk", lat: 20.9854, lng: 105.8477 },
   { row: 40, zone: "Xuân Thủy", area: "河內 - 春水街 Xuân Thủy", name: "Lan Anh DKT / @Lananh0583713897", contact: "TG @Lananh0583713897", status: "✅ 白名單", count: 5, driveId: "1JKPdfCbNvh5MD9mR8nfC0nqt0r6omWTJ", lat: 21.0365, lng: 105.7849 },
-  { row: 41, zone: "Doãn Kế Thiện", area: "河內 - 段計善街 Doãn Kế Thiện", name: "Trang Xinh / @trangxinh1123", contact: "TG @trangxinh1123 / 電話 0338939737", status: "📊 已建檔", count: 4, driveId: "1i8kWKy7w9Sx-n3lb5BMZKIUT2Sif9f5X", lat: 21.0424, lng: 105.7810 },
+  { row: 41, zone: "Doãn Kế Thiện", area: "河內 - 段計善街 Doãn Kế Thiện", name: "Trang Xinh / @trangxinh1123", contact: "TG @trangxinh1123 / 電話 0338939737", status: "📊 已建檔", count: 4, driveId: "1i8kWKy7w9Sx-n3lb5BMZKIUT2Sif9f5X", lat: 21.0424, lng: 105.781 },
   { row: 42, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 Âu Cơ, Tây Hồ（近西湖花谷）", name: "@My11180", contact: "TG @My11180", status: "📊 已建檔", count: 4, driveId: "1-aBjJCBAGT9CEA0nyEVjw1NTKumV3EZ3", lat: 21.0748, lng: 105.8194 },
   { row: 43, zone: "Trần Thái Tông", area: "河內 - 陳泰宗街44巷27號", name: "E Thuý Anh", contact: "TG: @baqyem / 電話 0379237194", status: "📊 已建檔", count: 1, driveId: "1PqfF8_H73WeW1F5SKDdkPOn6SwGyZjo8", lat: 21.0322, lng: 105.7891 },
-  { row: 44, zone: "Trung Kính", area: "河內 - 中敬街 Trung Kính", name: "Gia Linh / @linkxinhcute", contact: "TG @linkxinhcute / 電話 0869264523", status: "📊 已建檔", count: 4, driveId: "1WPAbhAugYRHvjtvEH9-W23MQkPZSJjGZ", lat: 21.0164, lng: 105.7921 },
+  { row: 44, zone: "Trung Kính", area: "河內 - 中敬街 Trung Kính", name: "Gia Linh / @linkxinhcute", contact: "TG @linkxinhcute / 電話 0869264523", status: "✅ 白名單", count: 5, driveId: "1WPAbhAugYRHvjtvEH9-W23MQkPZSJjGZ", lat: 21.0164, lng: 105.7921 },
   { row: 45, zone: "其他區域", area: "河內 - 紙橋郡 Hoàng Quốc Việt", name: "Nhi HQV 9999 / @Nhidam999", contact: "電話 0869080326 / TG @Nhidam999", status: "📊 已建檔", count: 4, driveId: "1aS1D8de5e093WCzE2zgm4JPu4IUsUCoE", lat: 21.0468, lng: 105.7929 },
   { row: 46, zone: "Doãn Kế Thiện", area: "河內 - 紙橋郡 Doãn Kế Thiện", name: "An Nhiên 2k8 / @annhien2k08", contact: "TG @annhien2k08", status: "✅ 白名單", count: 6, driveId: "1RxNyMWEkSjWMkyGNjyCFXFJWK41ILY9F", lat: 21.0443, lng: 105.7819 },
-  { row: 47, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 850 Đường Láng", name: "Diễm Thanh / @diemthanhh", contact: "TG @diemthanhh", status: "✅ 白名單", count: 5, driveId: "1_94myodhc8vqQMSr5zh0dowsQCwLUSfM", lat: 21.0202, lng: 105.8024 },
+  { row: 47, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 850 Đường Láng", name: "Diễm Thanh / @diemthanhh", contact: "TG @diemthanhh", status: "✅ 白名單", count: 15, driveId: "1_94myodhc8vqQMSr5zh0dowsQCwLUSfM", lat: 21.0202, lng: 105.8024 },
   { row: 48, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 Xuân La", name: "Mẫn Nhi 2k4", contact: "TG @Mannhimurru / 電話 0924037812", status: "📊 已建檔", count: 1, driveId: "1JZu3rc7zMhdXLJ_bbF6OeU4giRcUem1q", lat: 21.0668, lng: 105.8069 },
-  { row: 49, zone: "其他區域", area: "河內 - 二徵夫人郡 Bạch Mai", name: "Quynh Chi / @Quynhchi2003ND", contact: "TG @Quynhchi2003ND / Zalo 0898280747", status: "📊 已建檔", count: 4, driveId: "1M44NX4PpNyCPhmjQO0kZsFp0EwkyEirM", lat: 21.0022, lng: 105.8511 },
+  { row: 49, zone: "其他區域", area: "河內 - 二徵夫人郡 Bạch Mai", name: "Quynh Chi / @Quynhchi2003ND", contact: "TG @Quynhchi2003ND / Zalo 0898280747", status: "✅ 白名單", count: 5, driveId: "1M44NX4PpNyCPhmjQO0kZsFp0EwkyEirM", lat: 21.0022, lng: 105.8511 },
   { row: 50, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 Lạc Long Quân", name: "Linhcông chúa / @linhcongchua123", contact: "TG @linhcongchua123 / Zalo 0799584585", status: "📊 已建檔", count: 4, driveId: "1J9Bvs_AXqRurd9DbOkFJ1Nvs6B_sAH1F", lat: 21.0617, lng: 105.8111 },
-  { row: 51, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 An Dương Vương", name: "Thiên Di / @ThienDi95", contact: "TG @ThienDi95 / 電話 0384770842", status: "📊 已建檔", count: 4, driveId: "1trAtPV-hSStsdL1v2ZCbbu0yuHFj-JFV", lat: 21.0844, lng: 105.8056 },
+  { row: 51, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 An Dương Vương", name: "Thiên Di / @ThienDi95", contact: "TG @ThienDi95 / 電話 0384770842", status: "✅ 白名單", count: 6, driveId: "1trAtPV-hSStsdL1v2ZCbbu0yuHFj-JFV", lat: 21.0844, lng: 105.8056 },
   { row: 52, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 Xã Đàn", name: "vân nguyễn / @Vanvan_999", contact: "TG @Vanvan_999", status: "✅ 白名單", count: 6, driveId: "1blSHpVw0lkKnvIWIcQ5rM05wvldWrkJ_", lat: 21.0135, lng: 105.8325 },
-  { row: 53, zone: "Mỹ Đình", area: "河內 - 南慈廉郡 Nguyễn Hoàng - Mỹ Đình", name: "Thanh Y / @Thanh_Y447", contact: "TG @Thanh_Y447 / Zalo 0326315447", status: "📊 已建檔", count: 4, driveId: "1MDrc9DuHlo2lKtkjX5grK1V87zY7b0x7", lat: 21.0325, lng: 105.7725 },
-  { row: 54, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 Xã Đàn", name: "Linh Châu 2k1 / @linhchau2001", contact: "TG @linhchau2001", status: "✅ 白名單", count: 6, driveId: "1tAYDha2rQm58aGDbOyfPv4rzN_yY-qir", lat: 21.0138, lng: 105.8328 },
-  { row: 55, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 Chùa Láng", name: "Phương Thỏ / @phuongtho2k2", contact: "TG @phuongtho2k2 / Zalo 0777721297", status: "📊 已建檔", count: 4, driveId: "1dksDo1t0APQnZAsUjREb_4pOsGvhWiAC", lat: 21.0232, lng: 105.8038 },
+  { row: 53, zone: "Mỹ Đình", area: "河內 - 南慈廉郡 Nguyễn Hoàng - Mỹ Đình", name: "Thanh Y / @Thanh_Y447", contact: "TG @Thanh_Y447 / Zalo 0326315447", status: "✅ 白名單", count: 5, driveId: "1MDrc9DuHlo2lKtkjX5grK1V87zY7b0x7", lat: 21.0325, lng: 105.7725 },
+  { row: 54, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 Xã Đàn", name: "Linh Châu 2k1 / @linhchau2001", contact: "TG @linhchau2001", status: "✅ 白名單", count: 11, driveId: "1tAYDha2rQm58aGDbOyfPv4rzN_yY-qir", lat: 21.0138, lng: 105.8328 },
+  { row: 55, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 Chùa Láng", name: "Phương Thỏ / @phuongtho2k2", contact: "TG @phuongtho2k2 / Zalo 0777721297", status: "✅ 白名單", count: 5, driveId: "1dksDo1t0APQnZAsUjREb_4pOsGvhWiAC", lat: 21.0232, lng: 105.8038 },
   { row: 56, zone: "其他區域", area: "河內 - 青春郡 Thượng Đình", name: "Bé mít 2k2 / @bemit2k2", contact: "TG @bemit2k2", status: "📊 已建檔", count: 4, driveId: "1FYjBCoVy6fO_OaPqbnKZM-_F5H9jL94W", lat: 20.9968, lng: 105.8152 },
-  { row: 57, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 ngõ 376 Thuỵ Khuê", name: "Lê Vy 2k / @levy202", contact: "電話 0342414364 / TG @levy202", status: "📊 已建檔", count: 4, driveId: "1xvygei-lDcZdKTWFjmm0aA4q2Frz1Fom", lat: 21.0445, lng: 105.8142 }
+  { row: 57, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 ngõ 376 Thuỵ Khuê", name: "Lê Vy 2k / @levy202", contact: "電話 0342414364 / TG @levy202", status: "📊 已建檔", count: 4, driveId: "1xvygei-lDcZdKTWFjmm0aA4q2Frz1Fom", lat: 21.0445, lng: 105.8142 },
+  { row: 58, zone: "Đình Thôn", area: "河內 - 南慈廉郡 Đình Thôn", name: "Gia Hân / @giahan956", contact: "TG @giahan956 / 電話 0822869757", status: "✅ 白名單", count: 1, driveId: "1CqtvrWAPpDV0Y2xYUnx8DPIZF5TmFAc0", lat: 21.0241, lng: 105.7772 },
+  { row: 59, zone: "其他區域", area: "河內 - 紙橋郡/北慈廉郡 Hoàng Quốc Việt", name: "Di Di / @didi2kkkk", contact: "TG @didi2kkkk / 電話 0389174866", status: "✅ 白名單", count: 5, driveId: "1firBcLjTK6DjHoDRLxGHAYgKiBVbshEN", lat: 21.0465, lng: 105.7923 },
+  { row: 61, zone: "Trung Kính", area: "河內 - 紙橋郡 Trung Kính", name: "Diệu Hương / @dieuhuong785", contact: "TG @dieuhuong785", status: "✅ 白名單", count: 5, driveId: "15G0dygGdq_tWwboi0LMrjIGSQy7doa6a", lat: 21.0171, lng: 105.7928 },
+  { row: 62, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 Thái Hà", name: "San Mi / @Besan_tha", contact: "TG @Besan_tha", status: "✅ 白名單", count: 10, driveId: "1n0_LsC33qQWuRS9XM-qgiluONZyjU2uP", lat: 21.0126, lng: 105.8213 },
+  { row: 63, zone: "Mỹ Đình", area: "河內 - 南慈廉郡 Mỹ Đình", name: "Thu Hoài / @thuhoai298", contact: "TG @thuhoai298 / 電話 0896715612", status: "✅ 白名單", count: 14, driveId: "1LMbKGJ-t6Ofukcz_TBRWcLkOCRG7Lhmq", lat: 21.0291, lng: 105.7779 },
+  { row: 64, zone: "其他區域", area: "河內 - 紙橋郡 Trung Hoà（Chung cư mini）", name: "Tuệ Nghi / @tuenghi9999999", contact: "TG @tuenghi9999999 / Zalo 0794253333 / 電話 0794253333", status: "✅ 白名單", count: 16, driveId: "1A8LZOVUPl9Uwmen5gsLHcvrGUnJiU4Yr", lat: 21.0119, lng: 105.8021 },
+  { row: 65, zone: "其他區域", area: "河內 - 南慈廉郡 Lê Đức Thọ", name: "Diệu Nhi / @DieunhiLDT", contact: "TG @DieunhiLDT", status: "✅ 白名單", count: 9, driveId: "1AnlnZXyvZHAhUpF2_sAcQsY5TTp6GBOm", lat: 21.0273, lng: 105.7691 },
+  { row: 66, zone: "其他區域", area: "河內 - 紙橋郡 Phùng Chí Kiên", name: "Yu Yu / @yuyuchina98", contact: "TG @yuyuchina98 / 電話 0372948798", status: "✅ 白名單", count: 13, driveId: "17DvsAYZRTmBV5GZmbOlk2-zfIGuL4bGy", lat: 21.0439, lng: 105.8027 },
+  { row: 68, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 Lạc Long Quân", name: "Triệu Vy / @trieuvy_406", contact: "TG @trieuvy_406 / 電話 0972832406", status: "✅ 白名單", count: 8, driveId: "1LLDHpV5tatFOWcQlJkb5Xn5vzDyGnGx7", lat: 21.0622, lng: 105.8116 },
+  { row: 69, zone: "Tây Hồ (西湖郡)", area: "河內 - 西湖郡 Thuỵ Khuê（Ngõ 460 Thuỵ Khuê）", name: "Bé Tây / @Betaycantho2k", contact: "TG @Betaycantho2k", status: "✅ 白名單", count: 8, driveId: "1Y6OdDqw0HJJptY18jAQDI3Ksu7Ry3x3x", lat: 21.0454, lng: 105.8114 },
+  { row: 70, zone: "Trung Kính", area: "河內 - 紙橋郡 Trung Kính", name: "Mun Mun / @munmun_785", contact: "TG @munmun_785", status: "✅ 白名單", count: 7, driveId: "11zyTfcAsKFGrxDUWXVpLlfb4qQjDFo1y", lat: 21.0161, lng: 105.7918 },
+  { row: 71, zone: "Mỹ Đình", area: "河內 - 南慈廉郡 Mỹ Đình", name: "Mộc Trà / @moctra525", contact: "TG @moctra525 / 電話 0585801525", status: "✅ 白名單", count: 7, driveId: "1kTyTij5J-C3Q0L643lAYfGxJi-c4umLj", lat: 21.0281, lng: 105.7792 },
+  { row: 72, zone: "其他區域", area: "河內 - 青春郡/河東郡 Lê Trọng Tấn", name: "Hạ Vy / @havy840", contact: "TG @havy840 / 電話 0362766840", status: "✅ 白名單", count: 7, driveId: "1E9yQ5z2MIUWCzOHfwuYdeWxFR7LAUBFD", lat: 20.9962, lng: 105.8304 },
+  { row: 73, zone: "其他區域", area: "河內 - 青春郡/黃梅郡 Kim Giang（Cầu Dâu）", name: "Thanh Thanh / @Thanhthanjh", contact: "TG @Thanhthanjh / 電話 0347734587", status: "📊 已建檔", count: 4, driveId: "16RneooFOZpvMjJDtfTVxk9kOynz4iBvx", lat: 20.9748, lng: 105.8142 },
+  { row: 74, zone: "Đống Đa (棟多郡)", area: "河內 - 棟多郡 Thái Hà（278 Thái Hà）", name: "Yến Oanh / @Titi89011", contact: "TG @Titi89011", status: "✅ 白名單", count: 7, driveId: "1bSIiA9DQmX3dtf2iuSOVlJ3X9p9pN-S_", lat: 21.0131, lng: 105.8221 }
 ];
     let vnmapMap = null;
     let vnmapCluster = null;
